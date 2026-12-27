@@ -1281,7 +1281,7 @@
     "price_range": "$$$$",
     "seats": null,
     "format": "tasting-menu",
-    "group_id": null,
+    "group_id": "group_naeun",
     "ratings": {
       "michelin_stars": 2,
       "michelin_year": 2025,
@@ -2557,7 +2557,7 @@
     "price_range": "$$$$",
     "seats": null,
     "format": "fine-dining",
-    "group_id": null,
+    "group_id": "group_le_bernardin",
     "ratings": {
       "michelin_stars": 3,
       "michelin_year": 2025,
@@ -4425,7 +4425,7 @@
     "price_range": null,
     "seats": null,
     "format": null,
-    "group_id": null,
+    "group_id": "group_batali_bastianich",
     "ratings": {},
     "website": null,
     "notes": null
@@ -5509,7 +5509,7 @@
     "price_range": null,
     "seats": null,
     "format": null,
-    "group_id": null,
+    "group_id": "group_batali_bastianich",
     "ratings": {},
     "website": null,
     "notes": null
@@ -7505,7 +7505,7 @@
     "price_range": "$$$$",
     "seats": null,
     "format": "tasting-menu",
-    "group_id": null,
+    "group_id": "group_jean_georges",
     "ratings": {
       "michelin_stars": 2,
       "michelin_year": 2025
@@ -7529,7 +7529,7 @@
     "price_range": "$$$",
     "seats": null,
     "format": null,
-    "group_id": null,
+    "group_id": "group_jean_georges",
     "ratings": {},
     "website": null
   },
@@ -7574,7 +7574,7 @@
     "price_range": "$$$",
     "seats": null,
     "format": null,
-    "group_id": null,
+    "group_id": "group_crafted",
     "ratings": {},
     "website": null
   },
@@ -7596,7 +7596,7 @@
     "price_range": "$$$$",
     "seats": null,
     "format": "tasting-menu",
-    "group_id": null,
+    "group_id": "group_humm",
     "ratings": {
       "michelin_stars": 3,
       "michelin_year": 2025,
@@ -7715,7 +7715,7 @@
     "price_range": "$$$",
     "seats": null,
     "format": null,
-    "group_id": null,
+    "group_id": "group_frenchette",
     "ratings": {
       "jbf": [
         "Best New Restaurant 2019"
@@ -7943,7 +7943,7 @@
     "price_range": "$$$",
     "seats": null,
     "format": null,
-    "group_id": null,
+    "group_id": "group_kent",
     "ratings": {
       "michelin_stars": 1,
       "michelin_year": 2025
@@ -7967,7 +7967,7 @@
     "price_range": "$$$$",
     "seats": null,
     "format": "tasting-menu",
-    "group_id": null,
+    "group_id": "group_kent",
     "ratings": {},
     "website": null
   },
@@ -8015,7 +8015,7 @@
     "price_range": "$$$",
     "seats": null,
     "format": null,
-    "group_id": null,
+    "group_id": "group_mattos",
     "ratings": {
       "michelin_stars": 1,
       "michelin_year": 2025
@@ -8039,7 +8039,7 @@
     "price_range": "$$$",
     "seats": null,
     "format": null,
-    "group_id": null,
+    "group_id": "group_grovehouse",
     "ratings": {
       "michelin_stars": 1,
       "michelin_year": 2025
@@ -8156,7 +8156,7 @@
     "price_range": "$$$$",
     "seats": null,
     "format": null,
-    "group_id": null,
+    "group_id": "group_gracious",
     "ratings": {
       "michelin_stars": 1,
       "michelin_year": 2025
@@ -8225,7 +8225,7 @@
     "price_range": null,
     "seats": null,
     "format": null,
-    "group_id": null,
+    "group_id": "group_ushg",
     "ratings": {},
     "website": null
   },
@@ -8267,7 +8267,7 @@
     "price_range": null,
     "seats": null,
     "format": null,
-    "group_id": null,
+    "group_id": "group_momofuku",
     "ratings": {},
     "website": null
   },
@@ -8335,7 +8335,7 @@
     "price_range": null,
     "seats": null,
     "format": null,
-    "group_id": null,
+    "group_id": "group_sung_shim",
     "ratings": {
       "michelin_stars": 1,
       "michelin_year": 2025
@@ -8359,7 +8359,7 @@
     "price_range": null,
     "seats": null,
     "format": null,
-    "group_id": null,
+    "group_id": "group_sung_shim",
     "ratings": {
       "michelin_stars": 1,
       "michelin_year": 2025
@@ -8404,7 +8404,7 @@
     "price_range": null,
     "seats": null,
     "format": null,
-    "group_id": null,
+    "group_id": "group_momofuku",
     "ratings": {},
     "website": null
   },
@@ -8735,7 +8735,7 @@
     "price_range": null,
     "seats": null,
     "format": null,
-    "group_id": null,
+    "group_id": "group_morimoto",
     "ratings": {},
     "website": null
   },
@@ -8978,7 +8978,7 @@
     "price_range": null,
     "seats": null,
     "format": null,
-    "group_id": null,
+    "group_id": "group_baxtrom_hospitality",
     "ratings": {},
     "website": null
   },
@@ -9124,7 +9124,7 @@
     "price_range": null,
     "seats": null,
     "format": null,
-    "group_id": null,
+    "group_id": "group_starr",
     "ratings": {},
     "website": null
   },
@@ -9165,7 +9165,7 @@
     "price_range": null,
     "seats": null,
     "format": null,
-    "group_id": null,
+    "group_id": "group_batali_bastianich",
     "ratings": {},
     "website": null
   },
@@ -9249,7 +9249,7 @@
     "price_range": null,
     "seats": null,
     "format": null,
-    "group_id": null,
+    "group_id": "group_starr",
     "ratings": {
       "michelin_stars": 1,
       "michelin_year": 2025
@@ -9446,7 +9446,7 @@
     "price_range": null,
     "seats": null,
     "format": null,
-    "group_id": null,
+    "group_id": "group_jean_georges",
     "ratings": {},
     "website": null
   },
@@ -9511,7 +9511,7 @@
     "price_range": null,
     "seats": null,
     "format": null,
-    "group_id": null,
+    "group_id": "group_respect",
     "ratings": {
       "michelin_stars": 1,
       "michelin_year": 2025
@@ -9535,7 +9535,7 @@
     "price_range": null,
     "seats": null,
     "format": null,
-    "group_id": null,
+    "group_id": "group_empellon",
     "ratings": {},
     "website": null
   },
@@ -9621,7 +9621,7 @@
     "price_range": null,
     "seats": null,
     "format": null,
-    "group_id": null,
+    "group_id": "group_quality_branded",
     "ratings": {},
     "website": null
   },
@@ -9641,7 +9641,7 @@
     "price_range": null,
     "seats": null,
     "format": null,
-    "group_id": null,
+    "group_id": "group_quality_branded",
     "ratings": {},
     "website": null
   },
@@ -9662,7 +9662,7 @@
     "price_range": null,
     "seats": null,
     "format": null,
-    "group_id": null,
+    "group_id": "group_quality_branded",
     "ratings": {},
     "website": null
   },
@@ -9812,7 +9812,7 @@
     "price_range": null,
     "seats": null,
     "format": null,
-    "group_id": null,
+    "group_id": "group_batali_bastianich",
     "ratings": {},
     "website": null
   },
@@ -9893,7 +9893,7 @@
     "price_range": null,
     "seats": null,
     "format": null,
-    "group_id": null,
+    "group_id": "group_unapologetic_foods",
     "ratings": {
       "michelin_stars": 1,
       "michelin_year": 2025
@@ -9916,7 +9916,7 @@
     "price_range": null,
     "seats": null,
     "format": null,
-    "group_id": null,
+    "group_id": "group_unapologetic_foods",
     "ratings": {},
     "website": null
   },
@@ -9936,7 +9936,7 @@
     "price_range": null,
     "seats": null,
     "format": null,
-    "group_id": null,
+    "group_id": "group_unapologetic_foods",
     "ratings": {},
     "website": null
   },
@@ -10287,7 +10287,7 @@
     "price_range": null,
     "seats": null,
     "format": null,
-    "group_id": null,
+    "group_id": "group_officina_1397",
     "ratings": {},
     "website": null
   },
@@ -10307,7 +10307,7 @@
     "price_range": null,
     "seats": null,
     "format": null,
-    "group_id": null,
+    "group_id": "group_officina_1397",
     "ratings": {},
     "website": null
   },
@@ -10327,7 +10327,7 @@
     "price_range": null,
     "seats": null,
     "format": null,
-    "group_id": null,
+    "group_id": "group_officina_1397",
     "ratings": {},
     "website": null
   },

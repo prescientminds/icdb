@@ -104,7 +104,9 @@
     ],
     "city": "Los Angeles",
     "portfolio": [
-      "rest_jon_vinnys"
+      "rest_jon_vinnys",
+      "rest_animal",
+      "rest_son_of_a_gun"
     ],
     "description": "Animal (closed 2023), Son of a Gun (closed 2024), Jon & Vinny's (5 LA locations + Saudi Arabia), Cookbook Market (3 locations), Helen's Wines. Kismet partnership ended May 2021. Petit Trois partnership with Ludo Lefebvre.",
     "active": true,
@@ -230,7 +232,9 @@
     ],
     "city": "Los Angeles",
     "portfolio": [
-      "rest_aoc"
+      "rest_aoc",
+      "rest_lucques",
+      "rest_tavern"
     ],
     "description": "Suzanne Goin & Caroline Styne. A.O.C. (W. Hollywood), Hollywood Bowl Food + Wine (seasonal). Lucques (closed 2020), Tavern/A.O.C. Brentwood (closed Aug 2025), Caldo Verde + Cara Cara at Proper Hotel (closed). JBF Outstanding Chef (Goin 2016) and Outstanding Restaurateur (Styne 2018).",
     "active": true,
@@ -254,7 +258,8 @@
     "portfolio": [
       "rest_rustic_canyon",
       "rest_birdie_gs",
-      "rest_huckleberry"
+      "rest_huckleberry",
+      "rest_cassia"
     ],
     "description": "Josh Loeb, Zoe Nathan, Colby Goff. Santa Monica-based. Rustic Canyon (Jeremy Fox), Birdie G's, Huckleberry, Milo+Olive, Sweet Rose Creamery, Esters, The Dutchess (Ojai, chef Saw Naing). Cassia closed Feb 2025.",
     "active": true,
@@ -303,7 +308,8 @@
     "city": "Los Angeles",
     "portfolio": [
       "rest_sugarfish",
-      "rest_sushi_nozawa"
+      "rest_sushi_nozawa",
+      "rest_nozawa_bar"
     ],
     "description": "Nozawa's omakase concept scaled by Massimini. 30+ SUGARFISH locations plus KazuNori hand-roll bars. One of the most successful chef-brand scaling stories in American dining.",
     "active": true,
@@ -397,7 +403,8 @@
     "founded_year": 2017,
     "portfolio": [
       "rest_pasjoli",
-      "rest_seline"
+      "rest_seline",
+      "rest_dialogue"
     ],
     "total_locations": 2,
     "notable_alumni": [],
@@ -488,7 +495,8 @@
     "city": "Los Angeles",
     "founded_year": 2014,
     "portfolio": [
-      "rest_gwen"
+      "rest_gwen",
+      "rest_maude"
     ],
     "total_locations": 2,
     "notable_alumni": [
@@ -510,7 +518,8 @@
     "city": "Los Angeles",
     "founded_year": 2013,
     "portfolio": [
-      "rest_petit_trois"
+      "rest_petit_trois",
+      "rest_trois_mec"
     ],
     "total_locations": 3,
     "notable_alumni": [],
@@ -552,7 +561,9 @@
     "city": "Los Angeles",
     "founded_year": 2013,
     "portfolio": [
-      "rest_republique"
+      "rest_republique",
+      "rest_bicyclette",
+      "rest_sari_sari"
     ],
     "total_locations": 1,
     "notable_alumni": [],
@@ -572,7 +583,8 @@
     "city": "Los Angeles",
     "founded_year": 2008,
     "portfolio": [
-      "rest_kogi"
+      "rest_kogi",
+      "rest_locol"
     ],
     "total_locations": 3,
     "notable_alumni": [],
@@ -791,7 +803,8 @@
     "city": "Los Angeles",
     "founded_year": 2011,
     "portfolio": [
-      "rest_rossoblu"
+      "rest_rossoblu",
+      "rest_sotto"
     ],
     "total_locations": 1,
     "notable_alumni": [],
