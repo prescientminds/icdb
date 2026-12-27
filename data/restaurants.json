@@ -3380,23 +3380,23 @@
       "french",
       "californian"
     ],
-    "status": "open",
+    "status": "closed",
     "open_year": 1988,
-    "close_year": null,
+    "close_year": 2018,
     "price_range": "$$$$",
     "seats": null,
     "format": "fine-dining",
     "group_id": null,
     "ratings": {
-      "michelin_stars": 1,
-      "michelin_year": 2020,
       "jbf": [
         "Best Chef: California 2003 (winner, Sone)"
       ],
-      "other": []
+      "other": [
+        "Michelin ★ (former)"
+      ]
     },
     "website": null,
-    "notes": null
+    "notes": "Last service June 2, 2018."
   },
   {
     "id": "rest_huckleberry",
@@ -12150,5 +12150,30 @@
     },
     "website": null,
     "notes": null
+  },
+  {
+    "id": "rest_alain_ducasse_au_plaza_athenee",
+    "name": "Alain Ducasse au Plaza Athénée",
+    "address": "25 Avenue Montaigne",
+    "city": "Paris",
+    "neighborhood": null,
+    "state": null,
+    "cuisine_tags": [
+      "french",
+      "fine-dining"
+    ],
+    "status": "closed",
+    "open_year": 2000,
+    "close_year": 2021,
+    "price_range": "$$$$",
+    "seats": null,
+    "format": "tasting-menu",
+    "group_id": null,
+    "ratings": {
+      "jbf": [],
+      "other": []
+    },
+    "website": null,
+    "notes": "Ducasse left the Plaza Athénée in 2021."
   }
 ]
