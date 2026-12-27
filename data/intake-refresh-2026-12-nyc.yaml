@@ -1,0 +1,102 @@
+# 2026-12 refresh — NYC new chefs (Michelin NE 2026, JBF 2026). Sources: data/audit/refresh-2026-12/findings_nyc_awards.md
+default_city: "New York"
+default_state: "NY"
+chefs:
+  - name: "Kevin Finch"
+    bio: "Chef and co-owner, with Alexa Finch, of arthur in Greenpoint, which earned a Michelin star in its first guide (2026). Atelier Crenn alum."
+    tier: "lineage"
+    cuisine_tags: ["american", "tasting-menu"]
+    stops:
+      - restaurant: "Atelier Crenn"
+        position: "Cook"
+        mentor: "Dominique Crenn"
+        city: "San Francisco"
+        state: "CA"
+        cuisine_tags: ["french", "fine-dining"]
+      - restaurant: "arthur"
+        position: "Chef & Co-Owner"
+        is_current: true
+        neighborhood: "Greenpoint"
+        ratings: {michelin_stars: 1, michelin_year: 2026, jbf: [], other: []}
+  - name: "Eugeniu Zubco"
+    bio: "Chef of Yūgin, a 12-seat counter overlooking Central Park that earned a Michelin star in 2026. Masa alum."
+    tier: "lineage"
+    cuisine_tags: ["japanese", "omakase"]
+    stops:
+      - restaurant: "Masa"
+        position: "Cook"
+        mentor: "Masa Takayama"
+      - restaurant: "Yūgin"
+        position: "Chef"
+        is_current: true
+        ratings: {michelin_stars: 1, michelin_year: 2026, jbf: [], other: []}
+  - name: "Nadav Greenberg"
+    bio: "Chef of Or'esh in SoHo (Catch Hospitality Group), a Michelin star in 2026."
+    tier: "lineage"
+    cuisine_tags: ["mediterranean"]
+    stops:
+      - restaurant: "Or'esh"
+        position: "Chef"
+        is_current: true
+        neighborhood: "SoHo"
+        group_id: "group_catch_hospitality"
+        ratings: {michelin_stars: 1, michelin_year: 2026, jbf: [], other: []}
+  - name: "Michele Brogioni"
+    bio: "Chef of Manhatta, Union Square Hospitality Group's 60th-floor restaurant in the Financial District, a Michelin star in 2026."
+    tier: "lineage"
+    cuisine_tags: ["french", "american"]
+    stops:
+      - restaurant: "Manhatta"
+        position: "Executive Chef"
+        is_current: true
+        neighborhood: "Financial District"
+        group_id: "group_ushg"
+        ratings: {michelin_stars: 1, michelin_year: 2026, jbf: [], other: []}
+  - name: "Alexia Duchêne"
+    bio: "Chef of Le Chêne in the West Village; Michelin Young Chef Award (Northeast) 2026. Trained in Paris at Taillevent, Frenchie and Passerini, and in London at Simon Rogan's Fera at Claridge's."
+    birth_country: "FR"
+    tier: "lineage"
+    cuisine_tags: ["french"]
+    stops:
+      - restaurant: "Taillevent"
+        position: "Cook"
+        city: "Paris"
+        state: null
+      - restaurant: "Frenchie"
+        position: "Cook"
+        city: "Paris"
+        state: null
+      - restaurant: "Passerini"
+        position: "Cook"
+        city: "Paris"
+        state: null
+      - restaurant: "Fera at Claridge's"
+        position: "Cook"
+        city: "London"
+        state: null
+        restaurant_status: "closed"
+      - restaurant: "Le Chêne"
+        position: "Chef"
+        is_current: true
+        neighborhood: "West Village"
+        cuisine_tags: ["french"]
+        ratings: {jbf: [], other: ["Michelin Young Chef Award Northeast 2026 (Alexia Duchêne)"]}
+  - name: "Rasheeda Purdie"
+    bio: "Chef-owner of Ramen by Rā; James Beard Emerging Chef finalist 2026."
+    tier: "notable"
+    cuisine_tags: ["japanese", "ramen"]
+    stops:
+      - restaurant: "Ramen by Rā"
+        position: "Chef & Owner"
+        is_current: true
+        ratings: {jbf: ["Emerging Chef 2026 (finalist, Rasheeda Purdie)"], other: []}
+  - name: "Giovanni Cervantes"
+    bio: "Chef of Carnitas Ramirez in the East Village; James Beard Best Chef: New York State finalist 2026 (with Yvon de Tassigny)."
+    tier: "notable"
+    cuisine_tags: ["mexican", "tacos"]
+    stops:
+      - restaurant: "Carnitas Ramirez"
+        position: "Chef & Co-Owner"
+        is_current: true
+        neighborhood: "East Village"
+        ratings: {jbf: ["Best Chef: New York State 2026 (finalist, Giovanni Cervantes & Yvon de Tassigny)"], other: []}

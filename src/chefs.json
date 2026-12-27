@@ -6541,7 +6541,7 @@
     "photo_url": null,
     "instagram": null,
     "website": null,
-    "status": "active",
+    "status": "deceased",
     "tier": "lineage",
     "education": []
   },
@@ -8891,6 +8891,363 @@
     "website": null,
     "status": "active",
     "tier": "lineage",
+    "education": []
+  },
+  {
+    "id": "chef_kevin_finch",
+    "name": {
+      "first": "Kevin",
+      "last": "Finch",
+      "display": "Kevin Finch",
+      "nickname": null
+    },
+    "bio": "Chef and co-owner, with Alexa Finch, of arthur in Greenpoint, which earned a Michelin star in its first guide (2026). Atelier Crenn alum.",
+    "birth_year": null,
+    "birth_country": "US",
+    "birth_city": null,
+    "cuisine_tags": [
+      "american",
+      "tasting-menu"
+    ],
+    "photo_url": null,
+    "instagram": null,
+    "website": null,
+    "status": "active",
+    "tier": "lineage",
+    "education": []
+  },
+  {
+    "id": "chef_eugeniu_zubco",
+    "name": {
+      "first": "Eugeniu",
+      "last": "Zubco",
+      "display": "Eugeniu Zubco",
+      "nickname": null
+    },
+    "bio": "Chef of Yūgin, a 12-seat counter overlooking Central Park that earned a Michelin star in 2026. Masa alum.",
+    "birth_year": null,
+    "birth_country": "US",
+    "birth_city": null,
+    "cuisine_tags": [
+      "japanese",
+      "omakase"
+    ],
+    "photo_url": null,
+    "instagram": null,
+    "website": null,
+    "status": "active",
+    "tier": "lineage",
+    "education": []
+  },
+  {
+    "id": "chef_nadav_greenberg",
+    "name": {
+      "first": "Nadav",
+      "last": "Greenberg",
+      "display": "Nadav Greenberg",
+      "nickname": null
+    },
+    "bio": "Chef of Or'esh in SoHo (Catch Hospitality Group), a Michelin star in 2026.",
+    "birth_year": null,
+    "birth_country": "US",
+    "birth_city": null,
+    "cuisine_tags": [
+      "mediterranean"
+    ],
+    "photo_url": null,
+    "instagram": null,
+    "website": null,
+    "status": "active",
+    "tier": "lineage",
+    "education": []
+  },
+  {
+    "id": "chef_michele_brogioni",
+    "name": {
+      "first": "Michele",
+      "last": "Brogioni",
+      "display": "Michele Brogioni",
+      "nickname": null
+    },
+    "bio": "Chef of Manhatta, Union Square Hospitality Group's 60th-floor restaurant in the Financial District, a Michelin star in 2026.",
+    "birth_year": null,
+    "birth_country": "US",
+    "birth_city": null,
+    "cuisine_tags": [
+      "french",
+      "american"
+    ],
+    "photo_url": null,
+    "instagram": null,
+    "website": null,
+    "status": "active",
+    "tier": "lineage",
+    "education": []
+  },
+  {
+    "id": "chef_alexia_duchêne",
+    "name": {
+      "first": "Alexia",
+      "last": "Duchêne",
+      "display": "Alexia Duchêne",
+      "nickname": null
+    },
+    "bio": "Chef of Le Chêne in the West Village; Michelin Young Chef Award (Northeast) 2026. Trained in Paris at Taillevent, Frenchie and Passerini, and in London at Simon Rogan's Fera at Claridge's.",
+    "birth_year": null,
+    "birth_country": "FR",
+    "birth_city": null,
+    "cuisine_tags": [
+      "french"
+    ],
+    "photo_url": null,
+    "instagram": null,
+    "website": null,
+    "status": "active",
+    "tier": "lineage",
+    "education": []
+  },
+  {
+    "id": "chef_rasheeda_purdie",
+    "name": {
+      "first": "Rasheeda",
+      "last": "Purdie",
+      "display": "Rasheeda Purdie",
+      "nickname": null
+    },
+    "bio": "Chef-owner of Ramen by Rā; James Beard Emerging Chef finalist 2026.",
+    "birth_year": null,
+    "birth_country": "US",
+    "birth_city": null,
+    "cuisine_tags": [
+      "japanese",
+      "ramen"
+    ],
+    "photo_url": null,
+    "instagram": null,
+    "website": null,
+    "status": "active",
+    "tier": "notable",
+    "education": []
+  },
+  {
+    "id": "chef_giovanni_cervantes",
+    "name": {
+      "first": "Giovanni",
+      "last": "Cervantes",
+      "display": "Giovanni Cervantes",
+      "nickname": null
+    },
+    "bio": "Chef of Carnitas Ramirez in the East Village; James Beard Best Chef: New York State finalist 2026 (with Yvon de Tassigny).",
+    "birth_year": null,
+    "birth_country": "US",
+    "birth_city": null,
+    "cuisine_tags": [
+      "mexican",
+      "tacos"
+    ],
+    "photo_url": null,
+    "instagram": null,
+    "website": null,
+    "status": "active",
+    "tier": "notable",
+    "education": []
+  },
+  {
+    "id": "chef_brian_baik",
+    "name": {
+      "first": "Brian",
+      "last": "Baik",
+      "display": "Brian Baik",
+      "nickname": null
+    },
+    "bio": "Chef of Corridor 109 in Melrose Hill, a Michelin star in 2026. Cooked in New York at Eleven Madison Park, Bouley, Chef's Table at Brooklyn Fare and Sushi Noz. His parents founded Kobawoo House in Koreatown (1983).",
+    "birth_year": null,
+    "birth_country": "US",
+    "birth_city": null,
+    "cuisine_tags": [
+      "japanese",
+      "omakase"
+    ],
+    "photo_url": null,
+    "instagram": null,
+    "website": null,
+    "status": "active",
+    "tier": "lineage",
+    "education": []
+  },
+  {
+    "id": "chef_hayato_kojima",
+    "name": {
+      "first": "Hayato",
+      "last": "Kojima",
+      "display": "Hayato Kojima",
+      "nickname": null
+    },
+    "bio": "Chef of KOJIMA on Sawtelle, a Michelin star in 2026; previously ran Nishi-Ogikubo Hayato in Tokyo.",
+    "birth_year": null,
+    "birth_country": "JP",
+    "birth_city": null,
+    "cuisine_tags": [
+      "japanese",
+      "sushi"
+    ],
+    "photo_url": null,
+    "instagram": null,
+    "website": null,
+    "status": "active",
+    "tier": "lineage",
+    "education": []
+  },
+  {
+    "id": "chef_derek_wilcox",
+    "name": {
+      "first": "Derek",
+      "last": "Wilcox",
+      "display": "Derek Wilcox",
+      "nickname": null
+    },
+    "bio": "American kaiseki chef of Miura in Beverly Hills (the former Urasawa space), a Michelin star in 2026. Trained at Kikunoi in Kyoto and Sushi Aoki in Ginza; opened Shoji at 69 Leonard in New York.",
+    "birth_year": null,
+    "birth_country": "US",
+    "birth_city": null,
+    "cuisine_tags": [
+      "japanese",
+      "kaiseki"
+    ],
+    "photo_url": null,
+    "instagram": null,
+    "website": null,
+    "status": "active",
+    "tier": "lineage",
+    "education": []
+  },
+  {
+    "id": "chef_anna_sonenshein",
+    "name": {
+      "first": "Anna",
+      "last": "Sonenshein",
+      "display": "Anna Sonenshein",
+      "nickname": null
+    },
+    "bio": "Co-chef of Little Fish in Melrose Hill with Niki Vahle; the two met cooking at Son of a Gun in 2018. Michelin Young Chef Award California 2026.",
+    "birth_year": null,
+    "birth_country": "US",
+    "birth_city": null,
+    "cuisine_tags": [
+      "seafood"
+    ],
+    "photo_url": null,
+    "instagram": null,
+    "website": null,
+    "status": "active",
+    "tier": "lineage",
+    "education": []
+  },
+  {
+    "id": "chef_niki_vahle",
+    "name": {
+      "first": "Niki",
+      "last": "Vahle",
+      "display": "Niki Vahle",
+      "nickname": null
+    },
+    "bio": "Co-chef of Little Fish in Melrose Hill with Anna Sonenshein; the two met cooking at Son of a Gun in 2018. Michelin Young Chef Award California 2026.",
+    "birth_year": null,
+    "birth_country": "US",
+    "birth_city": null,
+    "cuisine_tags": [
+      "seafood"
+    ],
+    "photo_url": null,
+    "instagram": null,
+    "website": null,
+    "status": "active",
+    "tier": "lineage",
+    "education": []
+  },
+  {
+    "id": "chef_melissa_lópez",
+    "name": {
+      "first": "Melissa",
+      "last": "López",
+      "display": "Melissa López",
+      "nickname": null
+    },
+    "bio": "Chef of Barra Santos; Food & Wine Best New Chef 2026.",
+    "birth_year": null,
+    "birth_country": "US",
+    "birth_city": null,
+    "cuisine_tags": [],
+    "photo_url": null,
+    "instagram": null,
+    "website": null,
+    "status": "active",
+    "tier": "lineage",
+    "education": []
+  },
+  {
+    "id": "chef_john_wesley",
+    "name": {
+      "first": "John",
+      "last": "Wesley",
+      "display": "John Wesley",
+      "nickname": null
+    },
+    "bio": "Chef of Kiln in San Francisco (two Michelin stars); Food & Wine Best New Chef 2026.",
+    "birth_year": null,
+    "birth_country": "US",
+    "birth_city": null,
+    "cuisine_tags": [],
+    "photo_url": null,
+    "instagram": null,
+    "website": null,
+    "status": "active",
+    "tier": "lineage",
+    "education": []
+  },
+  {
+    "id": "chef_hannah_ziskin",
+    "name": {
+      "first": "Hannah",
+      "last": "Ziskin",
+      "display": "Hannah Ziskin",
+      "nickname": null
+    },
+    "bio": "Baker and owner of Quarter Sheets in Echo Park; James Beard Outstanding Pastry Chef or Baker semifinalist 2026.",
+    "birth_year": null,
+    "birth_country": "US",
+    "birth_city": null,
+    "cuisine_tags": [
+      "pizza",
+      "pastry"
+    ],
+    "photo_url": null,
+    "instagram": null,
+    "website": null,
+    "status": "active",
+    "tier": "notable",
+    "education": []
+  },
+  {
+    "id": "chef_andrew_muñoz",
+    "name": {
+      "first": "Andrew",
+      "last": "Muñoz",
+      "display": "Andrew Muñoz",
+      "nickname": null
+    },
+    "bio": "Pitmaster and co-owner, with Michelle Muñoz, of Moo's Craft Barbecue in Lincoln Heights; James Beard Best Chef: California semifinalists 2026.",
+    "birth_year": null,
+    "birth_country": "US",
+    "birth_city": null,
+    "cuisine_tags": [
+      "barbecue"
+    ],
+    "photo_url": null,
+    "instagram": null,
+    "website": null,
+    "status": "active",
+    "tier": "notable",
     "education": []
   }
 ]

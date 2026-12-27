@@ -49,36 +49,45 @@ export function getMentors(chefId: string): { mentor: Chef; stop: Stop }[] {
 }
 
 export function getProteges(chefId: string): { protege: Chef; stop: Stop }[] {
-  const protegeStops = stops.filter((s) => s.mentor_id === chefId);
-  const proteges: { protege: Chef; stop: Stop }[] = [];
-  for (const stop of protegeStops) {
+  // One entry per protégé: a chef with several stops under the same mentor
+  // (e.g. Campanile and Chi Spacca) is listed once, with their earliest stop.
+  const byChef = new Map<string, { protege: Chef; stop: Stop }>();
+  for (const stop of stops.filter((s) => s.mentor_id === chefId)) {
     const protege = getChef(stop.chef_id);
-    if (protege) proteges.push({ protege, stop });
+    if (!protege) continue;
+    const seen = byChef.get(protege.id);
+    if (!seen || (stop.start_year ?? 9999) < (seen.stop.start_year ?? 9999)) {
+      byChef.set(protege.id, { protege, stop });
+    }
   }
-  return proteges;
+  return Array.from(byChef.values());
 }
 
-export function getLineageTree(chefId: string): { id: string; name: string; proteges: ReturnType<typeof getLineageTree> }[] {
-  const directProteges = getProteges(chefId);
-  return directProteges.map(({ protege }) => ({
-    id: protege.id,
-    name: protege.name.display,
-    proteges: getLineageTree(protege.id),
-  }));
+type LineageNode = { id: string; name: string; proteges: LineageNode[] };
+
+export function getLineageTree(chefId: string, visited: Set<string> = new Set([chefId])): LineageNode[] {
+  return getProteges(chefId)
+    .filter(({ protege }) => !visited.has(protege.id))
+    .map(({ protege }) => ({
+      id: protege.id,
+      name: protege.name.display,
+      proteges: getLineageTree(protege.id, new Set([...visited, protege.id])),
+    }));
 }
 
 export function getProtegeCount(chefId: string): number {
-  return stops.filter((s) => s.mentor_id === chefId).length;
+  return new Set(stops.filter((s) => s.mentor_id === chefId).map((s) => s.chef_id)).size;
 }
 
 export function getTopMentors(n: number): { chef: Chef; protegeCount: number; currentRestaurant: Restaurant | undefined }[] {
-  const mentorCounts = new Map<string, number>();
+  const mentorProteges = new Map<string, Set<string>>();
   for (const stop of stops) {
     if (stop.mentor_id) {
-      mentorCounts.set(stop.mentor_id, (mentorCounts.get(stop.mentor_id) || 0) + 1);
+      if (!mentorProteges.has(stop.mentor_id)) mentorProteges.set(stop.mentor_id, new Set());
+      mentorProteges.get(stop.mentor_id)!.add(stop.chef_id);
     }
   }
-  return Array.from(mentorCounts.entries())
+  return Array.from(mentorProteges.entries(), ([id, set]) => [id, set.size] as [string, number])
     .sort((a, b) => b[1] - a[1])
     .slice(0, n)
     .map(([chefId, count]) => {
