@@ -36,9 +36,11 @@ export default function Home() {
     : chefs;
   const filteredChefIds = new Set(filteredChefs.map((c) => c.id));
 
-  const filteredMentorConnections = stops.filter(
-    (s) => s.mentor_id && (selectedCity ? filteredChefIds.has(s.chef_id) : true)
-  ).length;
+  const filteredMentorConnections = new Set(
+    stops
+      .filter((s) => s.mentor_id && (selectedCity ? filteredChefIds.has(s.chef_id) : true))
+      .map((s) => `${s.mentor_id}>${s.chef_id}`)
+  ).size;
 
   // Top mentors — filter to those based in selected city
   const allTopMentors = getTopMentors(20);
@@ -72,7 +74,7 @@ export default function Home() {
         </h1>
         <p className="text-lg text-stone-500 max-w-2xl">
           {filteredChefs.length} chefs. {filteredRestaurants.length} restaurants.{" "}
-          {filteredMentorConnections} verified mentor-protégé connections.{" "}
+          {filteredMentorConnections} mentor-protégé connections.{" "}
           {cityLabel
             ? `Trace the invisible lines between the kitchens that shaped ${cityLabel}.`
             : "Trace the invisible lines between the kitchens that shaped American dining."}

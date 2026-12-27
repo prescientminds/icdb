@@ -944,7 +944,8 @@
     "city": "New York",
     "portfolio": [
       "rest_carbone",
-      "rest_the_grill"
+      "rest_the_grill",
+      "rest_torrisi"
     ],
     "description": "Italian-American fine dining empire — 50+ restaurants globally. NYC: Carbone (Greenwich Village, 2013), Torrisi (Puck Building, Nolita, relaunched 2023, 1 Michelin star), The Grill (Midtown, Seagram Building), The Pool (Midtown, Seagram Building), ZZ's Clam Bar (Greenwich Village), ZZ's Club (members), The Lobster Club (Midtown), Dirty French (Lower East Side), Dirty French Steakhouse, Parm (multiple NYC locations), Sadelle's (SoHo), Contessa, Crown Club, Principessa, Bad Roman (Columbus Circle), Vino, Flamingo Grill. Carbone and Torrisi trained at Café Boulud (Boulud lineage). Global: Miami, Las Vegas, Hong Kong, Paris, Tel Aviv, Dallas.",
     "active": true,
@@ -988,7 +989,8 @@
     "city": "New York",
     "portfolio": [
       "rest_daniel",
-      "rest_café_boulud"
+      "rest_café_boulud",
+      "rest_brasserie_boulud"
     ],
     "description": "Daniel Boulud's restaurant group. Daniel (2 Michelin stars), Café Boulud, Le Pavillon. The most prolific mentor tree in NYC dining — alumni include Chang, Carmellini, Carbone, Torrisi, Anthony, Guarnaschelli, Nasr.",
     "active": true,
@@ -1357,7 +1359,8 @@
     ],
     "city": "New York",
     "portfolio": [
-      "rest_cote"
+      "rest_cote",
+      "rest_cote_550"
     ],
     "description": "Simon Kim's restaurant group. COTE Korean Steakhouse (Flatiron, 2017, 1 Michelin star — only Michelin-starred Korean tabletop grill in the world), Undercote (cocktail lounge beneath COTE), COQODAQ (fried chicken concept, 2024). Expanding: COTE Las Vegas (Venetian, 2025), COTE #2 at 550 Madison Ave (NYC), exclusive sushi restaurant with chef Masahiro Yoshitake at 550 Madison. Kim trained with Jean-Georges Vongerichten and Thomas Keller before opening Piora (Michelin star at 31).",
     "active": true,
@@ -1420,7 +1423,8 @@
     ],
     "city": "New York",
     "portfolio": [
-      "rest_eleven_madison_park"
+      "rest_eleven_madison_park",
+      "rest_humm"
     ],
     "description": "Daniel Humm's restaurant group (formerly Make It Nice). Eleven Madison Park (Flatiron, 3 Michelin stars, #1 World's 50 Best 2017, fully plant-based since 2021 — first and only plant-based 3-star in Michelin history), Clemente Bar, Eleven Madison Home (D2C lifestyle brand). Previously included The NoMad (partnership with Will Guidara, dissolved 2019). Also co-founded Rethink Food (nonprofit).",
     "active": true,

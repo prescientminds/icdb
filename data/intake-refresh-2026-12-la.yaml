@@ -1,0 +1,125 @@
+# 2026-12 refresh — LA/CA new chefs (Michelin CA 2026, JBF 2026, F&W BNC 2026). Sources: data/audit/refresh-2026-12/findings_la_awards.md
+default_city: "Los Angeles"
+default_state: "CA"
+chefs:
+  - name: "Brian Baik"
+    bio: "Chef of Corridor 109 in Melrose Hill, a Michelin star in 2026. Cooked in New York at Eleven Madison Park, Bouley, Chef's Table at Brooklyn Fare and Sushi Noz. His parents founded Kobawoo House in Koreatown (1983)."
+    tier: "lineage"
+    cuisine_tags: ["japanese", "omakase"]
+    stops:
+      - restaurant: "Eleven Madison Park"
+        position: "Cook"
+        mentor: "Daniel Humm"
+      - restaurant: "Bouley"
+        position: "Cook"
+        mentor: "David Bouley"
+      - restaurant: "Chef's Table at Brooklyn Fare"
+        position: "Cook"
+      - restaurant: "Sushi Noz"
+        position: "Cook"
+      - restaurant: "Corridor 109"
+        position: "Chef & Owner"
+        is_current: true
+        neighborhood: "Melrose Hill"
+        ratings: {michelin_stars: 1, michelin_year: 2026, jbf: [], other: []}
+  - name: "Hayato Kojima"
+    bio: "Chef of KOJIMA on Sawtelle, a Michelin star in 2026; previously ran Nishi-Ogikubo Hayato in Tokyo."
+    birth_country: "JP"
+    tier: "lineage"
+    cuisine_tags: ["japanese", "sushi"]
+    stops:
+      - restaurant: "Nishi-Ogikubo Hayato"
+        position: "Chef & Owner"
+        city: "Tokyo"
+        state: null
+        restaurant_status: "closed"
+      - restaurant: "KOJIMA"
+        position: "Chef & Owner"
+        is_current: true
+        neighborhood: "Sawtelle"
+        ratings: {michelin_stars: 1, michelin_year: 2026, jbf: [], other: []}
+  - name: "Derek Wilcox"
+    bio: "American kaiseki chef of Miura in Beverly Hills (the former Urasawa space), a Michelin star in 2026. Trained at Kikunoi in Kyoto and Sushi Aoki in Ginza; opened Shoji at 69 Leonard in New York."
+    tier: "lineage"
+    cuisine_tags: ["japanese", "kaiseki"]
+    stops:
+      - restaurant: "Kikunoi"
+        position: "Cook"
+        city: "Kyoto"
+        state: null
+      - restaurant: "Sushi Aoki"
+        position: "Cook"
+        city: "Tokyo"
+        state: null
+      - restaurant: "Shoji at 69 Leonard"
+        position: "Chef"
+        city: "New York"
+        state: "NY"
+        restaurant_status: "closed"
+      - restaurant: "Miura"
+        position: "Chef"
+        is_current: true
+        city: "Beverly Hills"
+        ratings: {michelin_stars: 1, michelin_year: 2026, jbf: [], other: []}
+  - name: "Anna Sonenshein"
+    bio: "Co-chef of Little Fish in Melrose Hill with Niki Vahle; the two met cooking at Son of a Gun in 2018. Michelin Young Chef Award California 2026."
+    tier: "lineage"
+    cuisine_tags: ["seafood"]
+    stops:
+      - restaurant: "Son of a Gun"
+        position: "Cook"
+        start_year: 2018
+      - restaurant: "Little Fish"
+        position: "Chef & Co-Owner"
+        is_current: true
+        neighborhood: "Melrose Hill"
+        cuisine_tags: ["seafood"]
+        ratings: {bib_gourmand: true, jbf: [], other: ["Michelin Young Chef Award California 2026 (Anna Sonenshein & Niki Vahle)", "Michelin Bib Gourmand (new 2026)", "LA Times 101 2026 #29"]}
+  - name: "Niki Vahle"
+    bio: "Co-chef of Little Fish in Melrose Hill with Anna Sonenshein; the two met cooking at Son of a Gun in 2018. Michelin Young Chef Award California 2026."
+    tier: "lineage"
+    cuisine_tags: ["seafood"]
+    stops:
+      - restaurant: "Son of a Gun"
+        position: "Cook"
+        start_year: 2018
+      - restaurant: "Little Fish"
+        position: "Chef & Co-Owner"
+        is_current: true
+  - name: "Melissa López"
+    bio: "Chef of Barra Santos; Food & Wine Best New Chef 2026."
+    tier: "lineage"
+    stops:
+      - restaurant: "Barra Santos"
+        position: "Chef"
+        is_current: true
+        ratings: {jbf: [], other: ["F&W Best New Chef 2026 (Melissa López)", "LA Times 101 2026 #80"]}
+  - name: "John Wesley"
+    bio: "Chef of Kiln in San Francisco (two Michelin stars); Food & Wine Best New Chef 2026."
+    tier: "lineage"
+    stops:
+      - restaurant: "Kiln"
+        position: "Chef"
+        is_current: true
+        city: "San Francisco"
+        ratings: {michelin_stars: 2, michelin_year: 2026, jbf: [], other: ["F&W Best New Chef 2026 (John Wesley)"]}
+  - name: "Hannah Ziskin"
+    bio: "Baker and owner of Quarter Sheets in Echo Park; James Beard Outstanding Pastry Chef or Baker semifinalist 2026."
+    tier: "notable"
+    cuisine_tags: ["pizza", "pastry"]
+    stops:
+      - restaurant: "Quarter Sheets"
+        position: "Chef & Owner"
+        is_current: true
+        neighborhood: "Echo Park"
+        ratings: {bib_gourmand: true, jbf: ["Outstanding Pastry Chef or Baker 2026 (semifinalist, Hannah Ziskin)"], other: ["LA Times 101 2026 #19"]}
+  - name: "Andrew Muñoz"
+    bio: "Pitmaster and co-owner, with Michelle Muñoz, of Moo's Craft Barbecue in Lincoln Heights; James Beard Best Chef: California semifinalists 2026."
+    tier: "notable"
+    cuisine_tags: ["barbecue"]
+    stops:
+      - restaurant: "Moo's Craft Barbecue"
+        position: "Pitmaster & Co-Owner"
+        is_current: true
+        neighborhood: "Lincoln Heights"
+        ratings: {bib_gourmand: true, jbf: ["Best Chef: California 2026 (semifinalist, Andrew & Michelle Muñoz)"], other: ["LA Times 101 2026 #51"]}

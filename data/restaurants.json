@@ -19,13 +19,15 @@
     "group_id": "group_cimarusti",
     "ratings": {
       "michelin_stars": 3,
-      "michelin_year": 2025,
+      "michelin_year": 2026,
       "jbf": [
-        "Best Chef: West 2019 (winner)"
+        "Best Chef: West 2019 (winner)",
+        "Outstanding Hospitality 2026 (winner)"
       ],
       "other": [
         "Green Michelin Star",
-        "World's 50 Best North America 2025"
+        "World's 50 Best North America 2025",
+        "LA Times 101 2026 #8"
       ]
     },
     "website": null,
@@ -42,16 +44,16 @@
       "seafood",
       "new-england"
     ],
-    "status": "open",
+    "status": "closed",
     "open_year": 2013,
-    "close_year": null,
+    "close_year": 2026,
     "price_range": "$$",
     "seats": null,
     "format": "casual",
     "group_id": "group_cimarusti",
     "ratings": {},
     "website": null,
-    "notes": null
+    "notes": "Closed July 1, 2026 after 13 years."
   },
   {
     "id": "rest_nnaka",
@@ -72,13 +74,15 @@
     "format": "tasting-menu",
     "group_id": "group_nakayama",
     "ratings": {
-      "michelin_stars": 2,
-      "michelin_year": 2025,
+      "michelin_stars": 1,
+      "michelin_year": 2026,
       "jbf": [
-        "Outstanding Chef 2026 (semifinalist)"
+        "Outstanding Chef 2026 (semifinalist)",
+        "Outstanding Chef 2026 (finalist, Niki Nakayama)"
       ],
       "other": [
-        "Netflix Chef's Table S1E4"
+        "Netflix Chef's Table S1E4",
+        "LA Times 101 2026 #6"
       ]
     },
     "website": null,
@@ -103,8 +107,10 @@
     "format": "a-la-carte",
     "group_id": "group_nakayama",
     "ratings": {
-      "michelin_stars": 1,
-      "michelin_year": 2025
+      "jbf": [],
+      "other": [
+        "Michelin ★ (not in 2025 or 2026 guide)"
+      ]
     },
     "website": null,
     "notes": null
@@ -127,10 +133,11 @@
     "format": "a-la-carte",
     "group_id": "group_beran",
     "ratings": {
-      "michelin_stars": 1,
-      "michelin_year": 2025,
       "jbf": [
         "Best Chef: California 2026 (semifinalist)"
+      ],
+      "other": [
+        "Michelin ★ (not in 2025 or 2026 guide)"
       ]
     },
     "website": null,
@@ -154,7 +161,14 @@
     "seats": null,
     "format": "tasting-menu",
     "group_id": "group_beran",
-    "ratings": {},
+    "ratings": {
+      "jbf": [
+        "Best Chef: California 2026 (winner, Dave Beran)"
+      ],
+      "other": [],
+      "michelin_stars": 1,
+      "michelin_year": 2026
+    },
     "website": null,
     "notes": null
   },
@@ -178,7 +192,9 @@
     "group_id": null,
     "ratings": {
       "michelin_stars": 3,
-      "michelin_year": 2025
+      "michelin_year": 2026,
+      "jbf": [],
+      "other": []
     },
     "website": null,
     "notes": "Reopened Nov 2024. Original Somni at SLS Beverly Hills operated 2018-2020 via ThinkFoodGroup."
@@ -227,14 +243,16 @@
     "format": "tasting-menu",
     "group_id": null,
     "ratings": {
-      "michelin_stars": 1,
-      "michelin_year": 2025,
+      "michelin_stars": 2,
+      "michelin_year": 2026,
       "jbf": [
-        "Best Chef: California 2025 (winner)"
+        "Best Chef: California 2025 (winner)",
+        "Outstanding Wine and Other Beverages Program 2026 (winner)"
       ],
       "other": [
         "#1 LA Times 101 (twice)",
-        "World's 50 Best: One to Watch 2024"
+        "World's 50 Best: One to Watch 2024",
+        "LA Times 101 2026 #2"
       ]
     },
     "website": null,
@@ -260,7 +278,9 @@
     "group_id": "group_kahn",
     "ratings": {
       "michelin_stars": 2,
-      "michelin_year": 2025
+      "michelin_year": 2026,
+      "jbf": [],
+      "other": []
     },
     "website": null,
     "notes": "Housed in Eric Owen Moss's 'Waffle' building. Closed during pandemic, reopened April 2024 as Vespertine 2.0."
@@ -285,7 +305,9 @@
     "group_id": "group_kahn",
     "ratings": {
       "michelin_stars": 1,
-      "michelin_year": 2025
+      "michelin_year": 2026,
+      "jbf": [],
+      "other": []
     },
     "website": null,
     "notes": null
@@ -331,9 +353,12 @@
     "group_id": null,
     "ratings": {
       "michelin_stars": 1,
-      "michelin_year": 2025,
+      "michelin_year": 2026,
       "other": [
         "Michelin Young Chef Award California 2025"
+      ],
+      "jbf": [
+        "Best New Restaurant 2026 (finalist)"
       ]
     },
     "website": null,
@@ -385,11 +410,11 @@
     "format": "a-la-carte",
     "group_id": "group_menashe_gergis",
     "ratings": {
-      "michelin_stars": 1,
-      "michelin_year": 2025,
       "other": [
-        "Bon Appetit #1 Best New Restaurant in America 2018"
-      ]
+        "Bon Appetit #1 Best New Restaurant in America 2018",
+        "Michelin ★ (not in 2025 or 2026 guide)"
+      ],
+      "jbf": []
     },
     "website": null,
     "notes": null
@@ -434,7 +459,11 @@
     "group_id": "group_bb_hospitality",
     "ratings": {
       "michelin_stars": 1,
-      "michelin_year": 2025
+      "michelin_year": 2026,
+      "jbf": [],
+      "other": [
+        "James Beard Lifetime Achievement Award 2026 (Nancy Silverton)"
+      ]
     },
     "website": null,
     "notes": null
@@ -457,7 +486,11 @@
     "seats": null,
     "format": "casual",
     "group_id": "group_bb_hospitality",
-    "ratings": {},
+    "ratings": {
+      "jbf": [],
+      "other": [],
+      "bib_gourmand": true
+    },
     "website": null,
     "notes": null
   },
@@ -550,7 +583,8 @@
     "ratings": {
       "jbf": [
         "Outstanding Restaurant 2026 (semifinalist)"
-      ]
+      ],
+      "other": []
     },
     "website": null,
     "notes": null
@@ -576,7 +610,11 @@
     "group_id": null,
     "ratings": {
       "jbf": [
-        "Best Chef: California 2026 (semifinalist)"
+        "Best Chef: California 2026 (semifinalist)",
+        "Best Chef: California 2026 (semifinalist, Brian Dunsmoor)"
+      ],
+      "other": [
+        "LA Times 101 2026 #4"
       ]
     },
     "website": null,
@@ -601,8 +639,10 @@
     "format": "a-la-carte",
     "group_id": null,
     "ratings": {
-      "michelin_stars": 1,
-      "michelin_year": 2022
+      "jbf": [],
+      "other": [
+        "Michelin ★ (not in 2025 or 2026 guide)"
+      ]
     },
     "website": null,
     "notes": "Dunsmoor departed 2021. Wes Whitsell took over and earned Michelin star."
@@ -628,7 +668,11 @@
     "group_id": null,
     "ratings": {
       "michelin_stars": 2,
-      "michelin_year": 2025
+      "michelin_year": 2026,
+      "jbf": [],
+      "other": [
+        "LA Times 101 2026 #7"
+      ]
     },
     "website": null,
     "notes": null
@@ -643,16 +687,16 @@
     "cuisine_tags": [
       "chinese"
     ],
-    "status": "open",
+    "status": "closed",
     "open_year": 2025,
-    "close_year": null,
+    "close_year": 2026,
     "price_range": "$$$$",
     "seats": null,
     "format": "a-la-carte",
     "group_id": "group_francis_miranda",
     "ratings": {},
     "website": null,
-    "notes": "Partnership between Mei Lin and restaurateur Francis Miranda."
+    "notes": "Partnership between Mei Lin and restaurateur Francis Miranda. Space rebranded as Tiger Tiger, Sept 2026, after Mei Lin left in April."
   },
   {
     "id": "rest_daybird",
@@ -723,12 +767,16 @@
     "group_id": null,
     "ratings": {
       "michelin_stars": 1,
-      "michelin_year": 2024,
+      "michelin_year": 2026,
       "jbf": [
         "Outstanding Chef 2026 (semifinalist)",
-        "Finalist 2023"
+        "Finalist 2023",
+        "Outstanding Chef 2026 (finalist, Gilberto Cetina)"
       ],
-      "bib_gourmand": true
+      "bib_gourmand": true,
+      "other": [
+        "LA Times 101 2026 #3"
+      ]
     },
     "website": null,
     "notes": null
@@ -776,7 +824,8 @@
     "group_id": null,
     "ratings": {
       "jbf": [
-        "Emerging Chef 2026 (semifinalist)"
+        "Emerging Chef 2026 (semifinalist)",
+        "Emerging Chef 2026 (finalist, Fátima Juárez)"
       ],
       "other": [
         "Eater: 15 Best Restaurants in America 2025",
@@ -792,7 +841,7 @@
     "name": "Morihiro",
     "address": null,
     "city": "Los Angeles",
-    "neighborhood": "Echo Park",
+    "neighborhood": "Victor Heights",
     "state": "CA",
     "cuisine_tags": [
       "japanese",
@@ -806,11 +855,14 @@
     "format": "omakase",
     "group_id": null,
     "ratings": {
-      "michelin_stars": 1,
-      "michelin_year": 2025
+      "jbf": [],
+      "other": [
+        "Michelin ★ (lost 2026)",
+        "LA Times 101 2026 #9"
+      ]
     },
     "website": null,
-    "notes": "Reopened at Elysian location Oct 2025. Previous incarnation was Mori Sushi in West LA (2008-2011, 1 star)."
+    "notes": "Reopened at Elysian location Oct 2025. Previous incarnation was Mori Sushi in West LA (2008-2011, 1 star). Moved from Atwater Village to Victor Heights, fall 2025."
   },
   {
     "id": "rest_tsubaki",
@@ -833,7 +885,9 @@
     "ratings": {
       "jbf": [
         "Best Chef: California 2026 (semifinalist)"
-      ]
+      ],
+      "other": [],
+      "bib_gourmand": true
     },
     "website": null,
     "notes": null
@@ -877,7 +931,12 @@
     "seats": null,
     "format": "a-la-carte",
     "group_id": null,
-    "ratings": {},
+    "ratings": {
+      "jbf": [
+        "Best Chef: California 2026 (semifinalist, Charles Namba)"
+      ],
+      "other": []
+    },
     "website": null,
     "notes": null
   },
@@ -893,9 +952,9 @@
       "middle-eastern",
       "californian"
     ],
-    "status": "open",
+    "status": "closed",
     "open_year": 2017,
-    "close_year": null,
+    "close_year": 2026,
     "price_range": "$$$",
     "seats": null,
     "format": "a-la-carte",
@@ -904,11 +963,14 @@
       "jbf": [
         "Best New Restaurant (nominee)",
         "Best Chef: California 2026 (semifinalist)",
-        "F&W Best New Chefs 2017"
-      ]
+        "F&W Best New Chefs 2017",
+        "Best Chef: California 2026 (semifinalist, Sarah Hymanson & Sara Kramer)"
+      ],
+      "other": [],
+      "bib_gourmand": true
     },
     "website": null,
-    "notes": "Originally backed by Jon Shook & Vinny Dotolo. Split and became fully independent May 2021."
+    "notes": "Originally backed by Jon Shook & Vinny Dotolo. Split and became fully independent May 2021. Closed Dec 20, 2026 at lease end (LA Times year-end list); Kismet Rotisserie continues."
   },
   {
     "id": "rest_gwen",
@@ -930,8 +992,10 @@
     "format": "a-la-carte",
     "group_id": "group_stone",
     "ratings": {
-      "michelin_stars": 1,
-      "michelin_year": 2025
+      "jbf": [],
+      "other": [
+        "Michelin ★ (lost 2026)"
+      ]
     },
     "website": null,
     "notes": "Includes butcher shop component."
@@ -956,7 +1020,9 @@
     "group_id": null,
     "ratings": {
       "michelin_stars": 1,
-      "michelin_year": 2025
+      "michelin_year": 2026,
+      "jbf": [],
+      "other": []
     },
     "website": null,
     "notes": "In former Mori Sushi space. No relation to previous tenant."
@@ -1055,8 +1121,12 @@
     "format": "tasting-menu",
     "group_id": null,
     "ratings": {
-      "michelin_stars": 2,
-      "michelin_year": 2025
+      "michelin_stars": 3,
+      "michelin_year": 2026,
+      "jbf": [],
+      "other": [
+        "Green Michelin Star"
+      ]
     },
     "website": null,
     "notes": "Dan Barber. Training ground for Kramer and Hymanson."
@@ -1168,8 +1238,10 @@
     "format": "a-la-carte",
     "group_id": "group_wolfgang_puck",
     "ratings": {
-      "michelin_stars": 2,
-      "michelin_year": 2009
+      "jbf": [],
+      "other": [
+        "Michelin ★★ (not in 2025 or 2026 guide)"
+      ]
     },
     "website": null,
     "notes": "Wolfgang Puck. Training ground for Nancy Silverton (pastry chef) and Michael Cimarusti (chef de cuisine)."
@@ -1287,6 +1359,9 @@
       "michelin_year": 2025,
       "jbf": [
         "Outstanding Hospitality 2025 (winner)"
+      ],
+      "other": [
+        "NYT 100 Best NYC 2026 (top 10)"
       ]
     },
     "website": null,
@@ -1787,8 +1862,10 @@
     "format": "a-la-carte",
     "group_id": "group_wolfgang_puck",
     "ratings": {
-      "michelin_stars": 1,
-      "michelin_year": 2021
+      "jbf": [],
+      "other": [
+        "Michelin ★ (not in 2025 or 2026 guide)"
+      ]
     },
     "website": null,
     "notes": "Wolfgang Puck. At the Beverly Wilshire."
@@ -1857,10 +1934,11 @@
     "format": "a-la-carte",
     "group_id": "group_manzke",
     "ratings": {
-      "michelin_stars": 1,
-      "michelin_year": 2025,
       "jbf": [
         "Best Chef: California 2024 (winner)"
+      ],
+      "other": [
+        "Michelin ★ (not in 2025 or 2026 guide)"
       ]
     },
     "website": null,
@@ -1929,8 +2007,10 @@
     "format": "a-la-carte",
     "group_id": "group_funke",
     "ratings": {
-      "michelin_stars": 1,
-      "michelin_year": 2025
+      "jbf": [],
+      "other": [
+        "Michelin ★ (not in 2025 or 2026 guide)"
+      ]
     },
     "website": null,
     "notes": "Evan Funke. Handmade pasta focus."
@@ -1978,7 +2058,9 @@
     "group_id": "group_citrin",
     "ratings": {
       "michelin_stars": 2,
-      "michelin_year": 2025
+      "michelin_year": 2026,
+      "jbf": [],
+      "other": []
     },
     "website": null,
     "notes": "Josiah Citrin. Longest-running multi-starred restaurant in LA."
@@ -2136,7 +2218,11 @@
     "seats": null,
     "format": "casual",
     "group_id": "group_shook_dotolo",
-    "ratings": {},
+    "ratings": {
+      "jbf": [],
+      "other": [],
+      "bib_gourmand": true
+    },
     "website": null,
     "notes": "Jon Shook & Vinny Dotolo. Multiple LA locations."
   },
@@ -2298,7 +2384,9 @@
     "group_id": null,
     "ratings": {
       "michelin_stars": 1,
-      "michelin_year": 2025
+      "michelin_year": 2026,
+      "jbf": [],
+      "other": []
     },
     "website": null,
     "notes": "Kevin Meehan."
@@ -2498,21 +2586,21 @@
       "american",
       "progressive"
     ],
-    "status": "open",
+    "status": "closed",
     "open_year": 1988,
-    "close_year": null,
+    "close_year": 2020,
     "price_range": "$$$$",
     "seats": null,
     "format": "fine-dining",
     "group_id": null,
     "ratings": {
-      "michelin_stars": 1,
-      "michelin_year": null,
       "jbf": [],
-      "other": []
+      "other": [
+        "Michelin ★ (not in 2025 or 2026 guide)"
+      ]
     },
     "website": null,
-    "notes": null
+    "notes": "Closed June 2020; space became Charlie Palmer Steak."
   },
   {
     "id": "rest_lesperance",
@@ -2988,7 +3076,8 @@
       ],
       "other": [
         "Esquire Best New Restaurants",
-        "LA Times"
+        "LA Times",
+        "LA Times 101 2026 #10"
       ]
     },
     "website": null,
@@ -3014,10 +3103,10 @@
     "format": "tasting-menu",
     "group_id": null,
     "ratings": {
-      "michelin_stars": 1,
-      "michelin_year": 2019,
       "jbf": [],
-      "other": []
+      "other": [
+        "Michelin ★ (not in 2025 or 2026 guide)"
+      ]
     },
     "website": null,
     "notes": null
@@ -3250,7 +3339,7 @@
     "group_id": "group_centeno",
     "ratings": {
       "michelin_stars": 1,
-      "michelin_year": 2019,
+      "michelin_year": 2026,
       "jbf": [],
       "other": []
     },
@@ -3759,7 +3848,13 @@
     "seats": null,
     "format": "casual",
     "group_id": "group_last_word",
-    "ratings": {},
+    "ratings": {
+      "jbf": [
+        "Outstanding Restaurateur 2026 (semifinalist, Last Word Hospitality)"
+      ],
+      "other": [],
+      "bib_gourmand": true
+    },
     "website": null,
     "notes": null
   },
@@ -4014,7 +4109,13 @@
     "seats": null,
     "format": "casual",
     "group_id": null,
-    "ratings": {},
+    "ratings": {
+      "jbf": [],
+      "other": [
+        "Michelin Bib Gourmand (new 2026)"
+      ],
+      "bib_gourmand": true
+    },
     "website": null,
     "notes": null
   },
@@ -4117,9 +4218,9 @@
       "japanese",
       "seafood"
     ],
-    "status": "open",
+    "status": "closed",
     "open_year": null,
-    "close_year": null,
+    "close_year": 2026,
     "price_range": "$$$",
     "seats": null,
     "format": "fine-dining",
@@ -4130,7 +4231,7 @@
       ]
     },
     "website": null,
-    "notes": null
+    "notes": "Closed January 2026; team plans to relocate."
   },
   {
     "id": "rest_koya",
@@ -4292,7 +4393,12 @@
     "seats": null,
     "format": "casual",
     "group_id": "group_last_word",
-    "ratings": {},
+    "ratings": {
+      "jbf": [
+        "Outstanding Restaurateur 2026 (semifinalist, Last Word Hospitality)"
+      ],
+      "other": []
+    },
     "website": null,
     "notes": null
   },
@@ -4426,7 +4532,12 @@
     "seats": null,
     "format": null,
     "group_id": "group_batali_bastianich",
-    "ratings": {},
+    "ratings": {
+      "jbf": [],
+      "other": [],
+      "michelin_stars": 1,
+      "michelin_year": 2026
+    },
     "website": null,
     "notes": null
   },
@@ -4577,8 +4688,10 @@
     "format": "fine-dining",
     "group_id": null,
     "ratings": {
-      "michelin_stars": 1,
-      "michelin_year": 2023
+      "jbf": [],
+      "other": [
+        "Michelin ★ (lost 2026)"
+      ]
     },
     "website": null,
     "notes": null
@@ -4624,7 +4737,9 @@
     "group_id": null,
     "ratings": {
       "michelin_stars": 1,
-      "michelin_year": 2021
+      "michelin_year": 2026,
+      "jbf": [],
+      "other": []
     },
     "website": null,
     "notes": null
@@ -4671,7 +4786,9 @@
     "group_id": null,
     "ratings": {
       "michelin_stars": 1,
-      "michelin_year": 2021
+      "michelin_year": 2026,
+      "jbf": [],
+      "other": []
     },
     "website": null,
     "notes": null
@@ -4697,7 +4814,9 @@
     "group_id": null,
     "ratings": {
       "michelin_stars": 1,
-      "michelin_year": 2022
+      "michelin_year": 2026,
+      "jbf": [],
+      "other": []
     },
     "website": null,
     "notes": null
@@ -4744,8 +4863,10 @@
     "format": "tasting-menu",
     "group_id": null,
     "ratings": {
-      "michelin_stars": 1,
-      "michelin_year": 2021
+      "jbf": [],
+      "other": [
+        "Michelin ★ (lost 2026)"
+      ]
     },
     "website": null,
     "notes": null
@@ -4791,8 +4912,10 @@
     "format": "omakase",
     "group_id": null,
     "ratings": {
-      "michelin_stars": 1,
-      "michelin_year": 2025
+      "jbf": [],
+      "other": [
+        "Michelin ★ (not in 2025 or 2026 guide)"
+      ]
     },
     "website": null,
     "notes": "Nozomi Mori trained here."
@@ -4808,19 +4931,21 @@
       "japanese",
       "kaiseki"
     ],
-    "status": "open",
+    "status": "closed",
     "open_year": 2023,
-    "close_year": null,
+    "close_year": 2025,
     "price_range": null,
     "seats": null,
     "format": "omakase",
     "group_id": null,
     "ratings": {
-      "michelin_stars": 1,
-      "michelin_year": 2024
+      "jbf": [],
+      "other": [
+        "Michelin ★ (not in 2025 or 2026 guide)"
+      ]
     },
     "website": null,
-    "notes": null
+    "notes": "Left Japan House Dec 31, 2025; says it will reopen at a new venue."
   },
   {
     "id": "rest_suzaku",
@@ -4952,7 +5077,11 @@
     "seats": null,
     "format": "fine-dining",
     "group_id": null,
-    "ratings": {},
+    "ratings": {
+      "jbf": [],
+      "other": [],
+      "bib_gourmand": true
+    },
     "website": null,
     "notes": null
   },
@@ -4994,7 +5123,14 @@
     "seats": null,
     "format": "fine-dining",
     "group_id": null,
-    "ratings": {},
+    "ratings": {
+      "jbf": [
+        "Best Chef: California 2026 (finalist, Kwang Uh)"
+      ],
+      "other": [
+        "LA Times 101 2026 #5"
+      ]
+    },
     "website": null,
     "notes": null
   },
@@ -5016,7 +5152,11 @@
     "seats": null,
     "format": null,
     "group_id": null,
-    "ratings": {},
+    "ratings": {
+      "jbf": [],
+      "other": [],
+      "bib_gourmand": true
+    },
     "website": null,
     "notes": null
   },
@@ -5188,7 +5328,11 @@
     "seats": null,
     "format": null,
     "group_id": null,
-    "ratings": {},
+    "ratings": {
+      "jbf": [],
+      "other": [],
+      "bib_gourmand": true
+    },
     "website": null,
     "notes": null
   },
@@ -5231,7 +5375,12 @@
     "seats": null,
     "format": null,
     "group_id": null,
-    "ratings": {},
+    "ratings": {
+      "jbf": [
+        "Emerging Chef 2026 (semifinalist)"
+      ],
+      "other": []
+    },
     "website": null,
     "notes": null
   },
@@ -5252,7 +5401,14 @@
     "seats": null,
     "format": "fine-dining",
     "group_id": null,
-    "ratings": {},
+    "ratings": {
+      "jbf": [],
+      "other": [
+        "LA Times 101 2026 #1"
+      ],
+      "michelin_stars": 1,
+      "michelin_year": 2026
+    },
     "website": null,
     "notes": null
   },
@@ -5403,7 +5559,12 @@
     "seats": null,
     "format": "omakase",
     "group_id": null,
-    "ratings": {},
+    "ratings": {
+      "jbf": [],
+      "other": [],
+      "michelin_stars": 1,
+      "michelin_year": 2026
+    },
     "website": null,
     "notes": null
   },
@@ -5482,16 +5643,16 @@
     "cuisine_tags": [
       "japanese"
     ],
-    "status": "open",
+    "status": "closed",
     "open_year": null,
-    "close_year": null,
+    "close_year": 2025,
     "price_range": null,
     "seats": null,
     "format": "fine-dining",
     "group_id": null,
     "ratings": {},
     "website": null,
-    "notes": null
+    "notes": "Closed July 19, 2025."
   },
   {
     "id": "rest_lupa",
@@ -5611,16 +5772,16 @@
     "cuisine_tags": [
       "italian"
     ],
-    "status": "open",
+    "status": "closed",
     "open_year": null,
-    "close_year": null,
+    "close_year": 2026,
     "price_range": null,
     "seats": null,
     "format": null,
     "group_id": "group_samson",
     "ratings": {},
     "website": null,
-    "notes": null
+    "notes": "Last regular service Nov 1, 2026; new concept planned for the space."
   },
   {
     "id": "rest_berenjak",
@@ -5712,7 +5873,9 @@
     "group_id": "group_citrin",
     "ratings": {
       "michelin_stars": 1,
-      "michelin_year": 2025
+      "michelin_year": 2026,
+      "jbf": [],
+      "other": []
     },
     "website": null,
     "notes": null
@@ -6390,7 +6553,9 @@
     "group_id": "group_sugarfish",
     "ratings": {
       "michelin_stars": 1,
-      "michelin_year": 2025
+      "michelin_year": 2026,
+      "jbf": [],
+      "other": []
     },
     "website": null,
     "notes": null
@@ -6414,7 +6579,9 @@
     "group_id": null,
     "ratings": {
       "michelin_stars": 1,
-      "michelin_year": 2025
+      "michelin_year": 2026,
+      "jbf": [],
+      "other": []
     },
     "website": null,
     "notes": null
@@ -6439,7 +6606,9 @@
     "group_id": null,
     "ratings": {
       "michelin_stars": 1,
-      "michelin_year": 2025
+      "michelin_year": 2026,
+      "jbf": [],
+      "other": []
     },
     "website": null,
     "notes": null
@@ -6527,7 +6696,12 @@
     "seats": null,
     "format": null,
     "group_id": null,
-    "ratings": {},
+    "ratings": {
+      "jbf": [
+        "Best New Restaurant 2026 (semifinalist)"
+      ],
+      "other": []
+    },
     "website": null,
     "notes": null
   },
@@ -6709,8 +6883,10 @@
     "format": "omakase",
     "group_id": null,
     "ratings": {
-      "michelin_stars": 1,
-      "michelin_year": 2019
+      "jbf": [],
+      "other": [
+        "Michelin ★ (not in 2025 or 2026 guide)"
+      ]
     },
     "website": null,
     "notes": null
@@ -6878,19 +7054,21 @@
     "cuisine_tags": [
       "italian"
     ],
-    "status": "open",
+    "status": "closed",
     "open_year": 2020,
-    "close_year": null,
+    "close_year": 2025,
     "price_range": "$$$$",
     "seats": null,
     "format": "fine-dining",
     "group_id": null,
     "ratings": {
-      "michelin_stars": 1,
-      "michelin_year": 2025
+      "jbf": [],
+      "other": [
+        "Michelin ★ (lost 2026)"
+      ]
     },
     "website": null,
-    "notes": null
+    "notes": "Last service Nov 22, 2025."
   },
   {
     "id": "rest_da_vittorio",
@@ -6977,7 +7155,9 @@
     "group_id": null,
     "ratings": {
       "bib_gourmand": true,
-      "michelin_year": 2025
+      "michelin_year": 2025,
+      "jbf": [],
+      "other": []
     },
     "website": null,
     "notes": null
@@ -7066,7 +7246,9 @@
     "group_id": null,
     "ratings": {
       "bib_gourmand": true,
-      "michelin_year": 2025
+      "michelin_year": 2025,
+      "jbf": [],
+      "other": []
     },
     "website": null,
     "notes": null
@@ -7208,12 +7390,12 @@
     "format": "omakase",
     "group_id": null,
     "ratings": {
-      "michelin_stars": 1,
-      "michelin_year": 2025,
       "other": [
         "Zagat 29/30 food (2011)",
-        "Zagat #1 food (2011)"
-      ]
+        "Zagat #1 food (2011)",
+        "Michelin ★ (not in 2025 or 2026 guide)"
+      ],
+      "jbf": []
     },
     "website": null,
     "notes": null
@@ -7237,8 +7419,10 @@
     "format": "omakase",
     "group_id": null,
     "ratings": {
-      "michelin_stars": 1,
-      "michelin_year": 2025
+      "jbf": [],
+      "other": [
+        "Michelin ★ (not in 2025 or 2026 guide)"
+      ]
     },
     "website": null,
     "notes": null
@@ -7389,7 +7573,9 @@
     "ratings": {
       "other": [
         "JBF semifinalist"
-      ]
+      ],
+      "jbf": [],
+      "bib_gourmand": true
     },
     "website": null,
     "notes": null
@@ -7508,7 +7694,11 @@
     "group_id": "group_jean_georges",
     "ratings": {
       "michelin_stars": 2,
-      "michelin_year": 2025
+      "michelin_year": 2025,
+      "jbf": [],
+      "other": [
+        "NYT 100 Best NYC 2026 #5"
+      ]
     },
     "website": null
   },
@@ -7553,7 +7743,11 @@
     "group_id": "group_ushg",
     "ratings": {
       "michelin_stars": 1,
-      "michelin_year": 2025
+      "michelin_year": 2025,
+      "jbf": [
+        "Best Chef: New York State 2026 (semifinalist, Aretah Ettarh)"
+      ],
+      "other": []
     },
     "website": null
   },
@@ -7568,15 +7762,16 @@
       "american",
       "seasonal"
     ],
-    "status": "open",
+    "status": "closed",
     "open_year": 2001,
-    "close_year": null,
+    "close_year": 2026,
     "price_range": "$$$",
     "seats": null,
     "format": null,
     "group_id": "group_crafted",
     "ratings": {},
-    "website": null
+    "website": null,
+    "notes": "Final service June 27, 2026."
   },
   {
     "id": "rest_eleven_madison_park",
@@ -7630,7 +7825,10 @@
     "ratings": {
       "jbf": [
         "Rising Star Chef 2000 (winner)"
-      ]
+      ],
+      "other": [],
+      "michelin_stars": 1,
+      "michelin_year": 2026
     },
     "website": null
   },
@@ -7757,18 +7955,21 @@
       "korean-american",
       "fine-dining"
     ],
-    "status": "open",
+    "status": "closed",
     "open_year": 2008,
-    "close_year": null,
+    "close_year": 2023,
     "price_range": "$$$$",
     "seats": null,
     "format": "tasting-menu",
     "group_id": "group_momofuku",
     "ratings": {
-      "michelin_stars": 2,
-      "michelin_year": 2019
+      "jbf": [],
+      "other": [
+        "Michelin ★★ (not in 2025 or 2026 guide)"
+      ]
     },
-    "website": null
+    "website": null,
+    "notes": "Closed Nov 2023; Kabawa now occupies the space."
   },
   {
     "id": "rest_wd50",
@@ -7832,7 +8033,11 @@
     "group_id": null,
     "ratings": {
       "michelin_stars": 2,
-      "michelin_year": 2025
+      "michelin_year": 2025,
+      "jbf": [],
+      "other": [
+        "NYT 100 Best NYC 2026 (top 10)"
+      ]
     },
     "website": null
   },
@@ -7968,7 +8173,14 @@
     "seats": null,
     "format": "tasting-menu",
     "group_id": "group_kent",
-    "ratings": {},
+    "ratings": {
+      "jbf": [],
+      "other": [
+        "F&W Best New Chef 2026 (Charlie Mitchell)"
+      ],
+      "michelin_stars": 2,
+      "michelin_year": 2026
+    },
     "website": null
   },
   {
@@ -7990,10 +8202,12 @@
     "format": null,
     "group_id": null,
     "ratings": {
-      "michelin_stars": 1,
-      "michelin_year": 2025,
       "jbf": [
-        "Best Chef: New York 2024 (winner)"
+        "Best Chef: New York 2024 (winner)",
+        "Outstanding Chef 2026 (semifinalist, Kwame Onwuachi)"
+      ],
+      "other": [
+        "Michelin ★ (not in 2025 or 2026 guide)"
       ]
     },
     "website": null
@@ -8041,8 +8255,12 @@
     "format": null,
     "group_id": "group_grovehouse",
     "ratings": {
-      "michelin_stars": 1,
-      "michelin_year": 2025
+      "jbf": [
+        "Outstanding Chef 2026 (semifinalist, Missy Robbins)"
+      ],
+      "other": [
+        "Michelin ★ (not in 2025 or 2026 guide)"
+      ]
     },
     "website": null
   },
@@ -8067,7 +8285,11 @@
     "group_id": null,
     "ratings": {
       "michelin_stars": 2,
-      "michelin_year": 2025
+      "michelin_year": 2025,
+      "jbf": [
+        "Outstanding Chef 2026 (semifinalist, Gabriel Kreuther)"
+      ],
+      "other": []
     },
     "website": null
   },
@@ -8135,7 +8357,12 @@
     "seats": null,
     "format": "omakase",
     "group_id": null,
-    "ratings": {},
+    "ratings": {
+      "jbf": [],
+      "other": [],
+      "michelin_stars": 1,
+      "michelin_year": 2026
+    },
     "website": null
   },
   {
@@ -8159,7 +8386,11 @@
     "group_id": "group_gracious",
     "ratings": {
       "michelin_stars": 1,
-      "michelin_year": 2025
+      "michelin_year": 2025,
+      "jbf": [
+        "Outstanding Restaurateur 2026 (semifinalist, Simon Kim)"
+      ],
+      "other": []
     },
     "website": null
   },
@@ -8181,7 +8412,12 @@
     "seats": null,
     "format": null,
     "group_id": null,
-    "ratings": {},
+    "ratings": {
+      "jbf": [],
+      "other": [],
+      "michelin_stars": 1,
+      "michelin_year": 2026
+    },
     "website": null
   },
   {
@@ -8219,15 +8455,16 @@
       "barbecue",
       "american"
     ],
-    "status": "open",
+    "status": "closed",
     "open_year": 2002,
-    "close_year": null,
+    "close_year": 2024,
     "price_range": null,
     "seats": null,
     "format": null,
     "group_id": "group_ushg",
     "ratings": {},
-    "website": null
+    "website": null,
+    "notes": "Flatiron closed 2020; Battery Park City closed Dec 2024."
   },
   {
     "id": "rest_le_meurice",
@@ -8274,7 +8511,7 @@
   {
     "id": "rest_huso",
     "name": "Huso",
-    "address": null,
+    "address": "323 Greenwich St",
     "city": "New York",
     "neighborhood": "Tribeca",
     "state": "NY",
@@ -8292,9 +8529,14 @@
     "group_id": null,
     "ratings": {
       "michelin_stars": 1,
-      "michelin_year": 2025
+      "michelin_year": 2025,
+      "jbf": [
+        "Best Chef: New York State 2026 (semifinalist, Buddha Lo)"
+      ],
+      "other": []
     },
-    "website": null
+    "website": null,
+    "notes": "Moved from the Upper East Side to Tribeca in 2025."
   },
   {
     "id": "rest_neta",
@@ -8405,7 +8647,14 @@
     "seats": null,
     "format": null,
     "group_id": "group_momofuku",
-    "ratings": {},
+    "ratings": {
+      "jbf": [
+        "Best New Restaurant 2026 (semifinalist)"
+      ],
+      "other": [
+        "NYT 100 Best NYC 2026 #1"
+      ]
+    },
     "website": null
   },
   {
@@ -8418,15 +8667,22 @@
     "cuisine_tags": [
       "korean"
     ],
-    "status": "closed",
+    "status": "open",
     "open_year": 2010,
-    "close_year": 2021,
+    "close_year": null,
     "price_range": null,
     "seats": null,
     "format": null,
     "group_id": null,
-    "ratings": {},
-    "website": null
+    "ratings": {
+      "jbf": [],
+      "other": [
+        "Michelin Bib Gourmand (new 2026)"
+      ],
+      "bib_gourmand": true
+    },
+    "website": null,
+    "notes": "Reopened Dec 2024 at 346 W 52nd St."
   },
   {
     "id": "rest_meju",
@@ -8447,7 +8703,16 @@
     "seats": null,
     "format": null,
     "group_id": null,
-    "ratings": {},
+    "ratings": {
+      "jbf": [
+        "Best Chef: New York State 2026 (winner, Hooni Kim)"
+      ],
+      "other": [
+        "NYT 100 Best NYC 2026 #4"
+      ],
+      "michelin_stars": 1,
+      "michelin_year": 2026
+    },
     "website": null
   },
   {
@@ -8496,7 +8761,11 @@
     "group_id": null,
     "ratings": {
       "michelin_stars": 1,
-      "michelin_year": 2025
+      "michelin_year": 2025,
+      "jbf": [
+        "Best Chef: New York State 2026 (semifinalist, Stefano Secchi)"
+      ],
+      "other": []
     },
     "website": null
   },
@@ -8511,9 +8780,9 @@
       "contemporary",
       "tasting-menu"
     ],
-    "status": "open",
+    "status": "closed",
     "open_year": 2013,
-    "close_year": null,
+    "close_year": 2023,
     "price_range": null,
     "seats": null,
     "format": null,
@@ -8542,7 +8811,11 @@
     "group_id": null,
     "ratings": {
       "michelin_stars": 1,
-      "michelin_year": 2025
+      "michelin_year": 2025,
+      "jbf": [
+        "Best Chef: New York State 2026 (finalist, Fidel Caballero)"
+      ],
+      "other": []
     },
     "website": null
   },
@@ -8608,7 +8881,12 @@
     "seats": null,
     "format": null,
     "group_id": null,
-    "ratings": {},
+    "ratings": {
+      "jbf": [
+        "Best Chef: New York State 2026 (semifinalist, Vikas Khanna)"
+      ],
+      "other": []
+    },
     "website": null
   },
   {
@@ -8692,8 +8970,10 @@
     "format": null,
     "group_id": null,
     "ratings": {
-      "michelin_stars": 1,
-      "michelin_year": 2025
+      "jbf": [],
+      "other": [
+        "Michelin ★ (not in 2025 or 2026 guide)"
+      ]
     },
     "website": null
   },
@@ -8936,7 +9216,11 @@
     "group_id": null,
     "ratings": {
       "michelin_stars": 1,
-      "michelin_year": 2025
+      "michelin_year": 2025,
+      "jbf": [
+        "Outstanding Restaurant 2026 (finalist)"
+      ],
+      "other": []
     },
     "website": null
   },
@@ -8958,7 +9242,12 @@
     "seats": null,
     "format": null,
     "group_id": null,
-    "ratings": {},
+    "ratings": {
+      "jbf": [
+        "Emerging Chef 2026 (semifinalist, Sunny Lee)"
+      ],
+      "other": []
+    },
     "website": null
   },
   {
@@ -9251,8 +9540,10 @@
     "format": null,
     "group_id": "group_starr",
     "ratings": {
-      "michelin_stars": 1,
-      "michelin_year": 2025
+      "jbf": [],
+      "other": [
+        "Michelin ★ (lost 2026)"
+      ]
     },
     "website": null
   },
@@ -9318,7 +9609,11 @@
     "group_id": null,
     "ratings": {
       "michelin_stars": 1,
-      "michelin_year": 2025
+      "michelin_year": 2025,
+      "jbf": [],
+      "other": [
+        "NYT 100 Best NYC 2026 #2"
+      ]
     },
     "website": null
   },
@@ -9385,7 +9680,12 @@
     "seats": null,
     "format": null,
     "group_id": null,
-    "ratings": {},
+    "ratings": {
+      "jbf": [
+        "Best Chef: New York State 2026 (finalist, Joshua Pinsky)"
+      ],
+      "other": []
+    },
     "website": null
   },
   {
@@ -9426,7 +9726,12 @@
     "seats": null,
     "format": null,
     "group_id": null,
-    "ratings": {},
+    "ratings": {
+      "jbf": [
+        "Best Chef: New York State 2026 (semifinalist, Fariyal Abdullahi)"
+      ],
+      "other": []
+    },
     "website": null
   },
   {
@@ -9513,8 +9818,10 @@
     "format": null,
     "group_id": "group_respect",
     "ratings": {
-      "michelin_stars": 1,
-      "michelin_year": 2025
+      "jbf": [],
+      "other": [
+        "Michelin ★ (not in 2025 or 2026 guide)"
+      ]
     },
     "website": null
   },
@@ -9684,7 +9991,12 @@
     "seats": null,
     "format": null,
     "group_id": null,
-    "ratings": {},
+    "ratings": {
+      "jbf": [
+        "Best Chef: New York State 2026 (semifinalist, Mads Refslund)"
+      ],
+      "other": []
+    },
     "website": null
   },
   {
@@ -9727,8 +10039,14 @@
     "seats": null,
     "format": null,
     "group_id": null,
-    "ratings": {},
-    "website": null
+    "ratings": {
+      "jbf": [],
+      "other": [],
+      "michelin_stars": 1,
+      "michelin_year": 2026
+    },
+    "website": null,
+    "notes": "Listed by Michelin 2026 as \"Family Meal at Blue Hill\"."
   },
   {
     "id": "rest_the_good_fork",
@@ -9791,8 +10109,10 @@
     "format": null,
     "group_id": null,
     "ratings": {
-      "michelin_stars": 1,
-      "michelin_year": 2025
+      "jbf": [],
+      "other": [
+        "Michelin ★ (not in 2025 or 2026 guide)"
+      ]
     },
     "website": null
   },
@@ -9873,7 +10193,12 @@
     "seats": null,
     "format": null,
     "group_id": null,
-    "ratings": {},
+    "ratings": {
+      "jbf": [
+        "Best Chef: New York State 2026 (finalist, Ayesha Nurdjaja)"
+      ],
+      "other": []
+    },
     "website": null
   },
   {
@@ -9896,7 +10221,11 @@
     "group_id": "group_unapologetic_foods",
     "ratings": {
       "michelin_stars": 1,
-      "michelin_year": 2025
+      "michelin_year": 2025,
+      "jbf": [],
+      "other": [
+        "NYT 100 Best NYC 2026 (top 10)"
+      ]
     },
     "website": null
   },
@@ -10135,7 +10464,11 @@
     "group_id": null,
     "ratings": {
       "michelin_stars": 1,
-      "michelin_year": 2025
+      "michelin_year": 2025,
+      "jbf": [
+        "Best Chef: New York State 2026 (semifinalist, Cheng Lin)"
+      ],
+      "other": []
     },
     "website": null
   },
@@ -10308,7 +10641,12 @@
     "seats": null,
     "format": null,
     "group_id": "group_officina_1397",
-    "ratings": {},
+    "ratings": {
+      "jbf": [
+        "Outstanding Restaurant 2026 (semifinalist)"
+      ],
+      "other": []
+    },
     "website": null
   },
   {
@@ -10342,15 +10680,16 @@
       "chinese",
       "american"
     ],
-    "status": "open",
+    "status": "closed",
     "open_year": null,
-    "close_year": null,
+    "close_year": 2022,
     "price_range": null,
     "seats": null,
     "format": null,
     "group_id": null,
     "ratings": {},
-    "website": null
+    "website": null,
+    "notes": "Last NYC location (Bushwick) closed July 2022."
   },
   {
     "id": "rest_lei",
@@ -10370,7 +10709,12 @@
     "seats": null,
     "format": null,
     "group_id": null,
-    "ratings": {},
+    "ratings": {
+      "jbf": [
+        "Best New Restaurant 2026 (winner)"
+      ],
+      "other": []
+    },
     "website": null
   },
   {
@@ -10455,7 +10799,12 @@
     "seats": null,
     "format": null,
     "group_id": null,
-    "ratings": {},
+    "ratings": {
+      "jbf": [],
+      "other": [],
+      "michelin_stars": 1,
+      "michelin_year": 2026
+    },
     "website": null
   },
   {
@@ -10469,16 +10818,18 @@
       "contemporary-american",
       "fine-dining"
     ],
-    "status": "open",
+    "status": "closed",
     "open_year": 2022,
-    "close_year": null,
+    "close_year": 2025,
     "price_range": null,
     "seats": null,
     "format": null,
     "group_id": null,
     "ratings": {
-      "michelin_stars": 1,
-      "michelin_year": 2025
+      "jbf": [],
+      "other": [
+        "Michelin ★ (not in 2025 or 2026 guide)"
+      ]
     },
     "website": null
   },
@@ -10702,7 +11053,7 @@
       "french",
       "bistro"
     ],
-    "status": "closed",
+    "status": "open",
     "open_year": null,
     "close_year": null,
     "price_range": null,
@@ -10710,7 +11061,8 @@
     "format": null,
     "group_id": null,
     "ratings": {},
-    "website": null
+    "website": null,
+    "notes": "Reopened 2019 at 52 Gansevoort St."
   },
   {
     "id": "rest_minetta_tavern",
@@ -10820,7 +11172,11 @@
     "group_id": null,
     "ratings": {
       "michelin_stars": 1,
-      "michelin_year": 2025
+      "michelin_year": 2025,
+      "jbf": [
+        "Best Chef: New York State 2026 (semifinalist, Christophe Bellanca)"
+      ],
+      "other": []
     },
     "website": null
   },
@@ -10865,8 +11221,10 @@
     "format": null,
     "group_id": null,
     "ratings": {
-      "michelin_stars": 1,
-      "michelin_year": 2025
+      "jbf": [],
+      "other": [
+        "Michelin ★ (lost 2026)"
+      ]
     },
     "website": null
   },
@@ -10889,8 +11247,10 @@
     "format": null,
     "group_id": null,
     "ratings": {
-      "michelin_stars": 1,
-      "michelin_year": 2025
+      "michelin_stars": 2,
+      "michelin_year": 2026,
+      "jbf": [],
+      "other": []
     },
     "website": null
   },
@@ -10914,8 +11274,10 @@
     "group_id": null,
     "ratings": {
       "jbf": [
-        "Best Chef: NY finalist 2025"
-      ]
+        "Best Chef: NY finalist 2025",
+        "Outstanding Hospitality 2026 (semifinalist)"
+      ],
+      "other": []
     },
     "website": null
   },
@@ -10937,7 +11299,12 @@
     "seats": null,
     "format": null,
     "group_id": null,
-    "ratings": {},
+    "ratings": {
+      "jbf": [
+        "Outstanding Pastry Chef or Baker 2026 (semifinalist, Eunji Lee)"
+      ],
+      "other": []
+    },
     "website": null
   },
   {
@@ -11021,8 +11388,10 @@
     "format": null,
     "group_id": null,
     "ratings": {
-      "michelin_stars": 1,
-      "michelin_year": 2025
+      "jbf": [],
+      "other": [
+        "Michelin ★ (lost 2026)"
+      ]
     },
     "website": null
   },
@@ -11046,5 +11415,740 @@
     "group_id": null,
     "ratings": {},
     "website": null
+  },
+  {
+    "id": "rest_atelier_crenn",
+    "name": "Atelier Crenn",
+    "address": null,
+    "city": "San Francisco",
+    "neighborhood": null,
+    "state": "CA",
+    "cuisine_tags": [
+      "french",
+      "fine-dining"
+    ],
+    "status": "open",
+    "open_year": null,
+    "close_year": null,
+    "price_range": null,
+    "seats": null,
+    "format": null,
+    "group_id": null,
+    "ratings": {},
+    "website": null
+  },
+  {
+    "id": "rest_arthur",
+    "name": "arthur",
+    "address": null,
+    "city": "New York",
+    "neighborhood": "Greenpoint",
+    "state": "NY",
+    "cuisine_tags": [],
+    "status": "open",
+    "open_year": null,
+    "close_year": null,
+    "price_range": null,
+    "seats": null,
+    "format": null,
+    "group_id": null,
+    "ratings": {
+      "michelin_stars": 1,
+      "michelin_year": 2026,
+      "jbf": [],
+      "other": []
+    },
+    "website": null
+  },
+  {
+    "id": "rest_yūgin",
+    "name": "Yūgin",
+    "address": null,
+    "city": "New York",
+    "neighborhood": null,
+    "state": "NY",
+    "cuisine_tags": [],
+    "status": "open",
+    "open_year": null,
+    "close_year": null,
+    "price_range": null,
+    "seats": null,
+    "format": null,
+    "group_id": null,
+    "ratings": {
+      "michelin_stars": 1,
+      "michelin_year": 2026,
+      "jbf": [],
+      "other": []
+    },
+    "website": null
+  },
+  {
+    "id": "rest_oresh",
+    "name": "Or'esh",
+    "address": null,
+    "city": "New York",
+    "neighborhood": "SoHo",
+    "state": "NY",
+    "cuisine_tags": [],
+    "status": "open",
+    "open_year": null,
+    "close_year": null,
+    "price_range": null,
+    "seats": null,
+    "format": null,
+    "group_id": "group_catch_hospitality",
+    "ratings": {
+      "michelin_stars": 1,
+      "michelin_year": 2026,
+      "jbf": [],
+      "other": []
+    },
+    "website": null
+  },
+  {
+    "id": "rest_manhatta",
+    "name": "Manhatta",
+    "address": null,
+    "city": "New York",
+    "neighborhood": "Financial District",
+    "state": "NY",
+    "cuisine_tags": [],
+    "status": "open",
+    "open_year": null,
+    "close_year": null,
+    "price_range": null,
+    "seats": null,
+    "format": null,
+    "group_id": "group_ushg",
+    "ratings": {
+      "michelin_stars": 1,
+      "michelin_year": 2026,
+      "jbf": [],
+      "other": []
+    },
+    "website": null
+  },
+  {
+    "id": "rest_frenchie",
+    "name": "Frenchie",
+    "address": null,
+    "city": "Paris",
+    "neighborhood": null,
+    "state": null,
+    "cuisine_tags": [],
+    "status": "open",
+    "open_year": null,
+    "close_year": null,
+    "price_range": null,
+    "seats": null,
+    "format": null,
+    "group_id": null,
+    "ratings": {},
+    "website": null
+  },
+  {
+    "id": "rest_passerini",
+    "name": "Passerini",
+    "address": null,
+    "city": "Paris",
+    "neighborhood": null,
+    "state": null,
+    "cuisine_tags": [],
+    "status": "open",
+    "open_year": null,
+    "close_year": null,
+    "price_range": null,
+    "seats": null,
+    "format": null,
+    "group_id": null,
+    "ratings": {},
+    "website": null
+  },
+  {
+    "id": "rest_fera_at_claridges",
+    "name": "Fera at Claridge's",
+    "address": null,
+    "city": "London",
+    "neighborhood": null,
+    "state": null,
+    "cuisine_tags": [],
+    "status": "closed",
+    "open_year": null,
+    "close_year": null,
+    "price_range": null,
+    "seats": null,
+    "format": null,
+    "group_id": null,
+    "ratings": {},
+    "website": null
+  },
+  {
+    "id": "rest_le_chêne",
+    "name": "Le Chêne",
+    "address": null,
+    "city": "New York",
+    "neighborhood": "West Village",
+    "state": "NY",
+    "cuisine_tags": [
+      "french"
+    ],
+    "status": "open",
+    "open_year": null,
+    "close_year": null,
+    "price_range": null,
+    "seats": null,
+    "format": null,
+    "group_id": null,
+    "ratings": {
+      "jbf": [],
+      "other": [
+        "Michelin Young Chef Award Northeast 2026 (Alexia Duchêne)"
+      ]
+    },
+    "website": null
+  },
+  {
+    "id": "rest_ramen_by_rā",
+    "name": "Ramen by Rā",
+    "address": null,
+    "city": "New York",
+    "neighborhood": null,
+    "state": "NY",
+    "cuisine_tags": [],
+    "status": "open",
+    "open_year": null,
+    "close_year": null,
+    "price_range": null,
+    "seats": null,
+    "format": null,
+    "group_id": null,
+    "ratings": {
+      "jbf": [
+        "Emerging Chef 2026 (finalist, Rasheeda Purdie)"
+      ],
+      "other": []
+    },
+    "website": null
+  },
+  {
+    "id": "rest_carnitas_ramirez",
+    "name": "Carnitas Ramirez",
+    "address": null,
+    "city": "New York",
+    "neighborhood": "East Village",
+    "state": "NY",
+    "cuisine_tags": [],
+    "status": "open",
+    "open_year": null,
+    "close_year": null,
+    "price_range": null,
+    "seats": null,
+    "format": null,
+    "group_id": null,
+    "ratings": {
+      "jbf": [
+        "Best Chef: New York State 2026 (finalist, Giovanni Cervantes & Yvon de Tassigny)"
+      ],
+      "other": []
+    },
+    "website": null
+  },
+  {
+    "id": "rest_corridor_109",
+    "name": "Corridor 109",
+    "address": null,
+    "city": "Los Angeles",
+    "neighborhood": "Melrose Hill",
+    "state": "CA",
+    "cuisine_tags": [],
+    "status": "open",
+    "open_year": null,
+    "close_year": null,
+    "price_range": null,
+    "seats": null,
+    "format": null,
+    "group_id": null,
+    "ratings": {
+      "michelin_stars": 1,
+      "michelin_year": 2026,
+      "jbf": [],
+      "other": []
+    },
+    "website": null
+  },
+  {
+    "id": "rest_nishiogikubo_hayato",
+    "name": "Nishi-Ogikubo Hayato",
+    "address": null,
+    "city": "Tokyo",
+    "neighborhood": null,
+    "state": null,
+    "cuisine_tags": [],
+    "status": "closed",
+    "open_year": null,
+    "close_year": null,
+    "price_range": null,
+    "seats": null,
+    "format": null,
+    "group_id": null,
+    "ratings": {},
+    "website": null
+  },
+  {
+    "id": "rest_kojima",
+    "name": "KOJIMA",
+    "address": null,
+    "city": "Los Angeles",
+    "neighborhood": "Sawtelle",
+    "state": "CA",
+    "cuisine_tags": [],
+    "status": "open",
+    "open_year": null,
+    "close_year": null,
+    "price_range": null,
+    "seats": null,
+    "format": null,
+    "group_id": null,
+    "ratings": {
+      "michelin_stars": 1,
+      "michelin_year": 2026,
+      "jbf": [],
+      "other": []
+    },
+    "website": null
+  },
+  {
+    "id": "rest_kikunoi",
+    "name": "Kikunoi",
+    "address": null,
+    "city": "Kyoto",
+    "neighborhood": null,
+    "state": null,
+    "cuisine_tags": [],
+    "status": "open",
+    "open_year": null,
+    "close_year": null,
+    "price_range": null,
+    "seats": null,
+    "format": null,
+    "group_id": null,
+    "ratings": {},
+    "website": null
+  },
+  {
+    "id": "rest_sushi_aoki",
+    "name": "Sushi Aoki",
+    "address": null,
+    "city": "Tokyo",
+    "neighborhood": null,
+    "state": null,
+    "cuisine_tags": [],
+    "status": "open",
+    "open_year": null,
+    "close_year": null,
+    "price_range": null,
+    "seats": null,
+    "format": null,
+    "group_id": null,
+    "ratings": {},
+    "website": null
+  },
+  {
+    "id": "rest_shoji_at_69_leonard",
+    "name": "Shoji at 69 Leonard",
+    "address": null,
+    "city": "New York",
+    "neighborhood": null,
+    "state": "NY",
+    "cuisine_tags": [],
+    "status": "closed",
+    "open_year": null,
+    "close_year": null,
+    "price_range": null,
+    "seats": null,
+    "format": null,
+    "group_id": null,
+    "ratings": {},
+    "website": null
+  },
+  {
+    "id": "rest_miura",
+    "name": "Miura",
+    "address": null,
+    "city": "Beverly Hills",
+    "neighborhood": null,
+    "state": "CA",
+    "cuisine_tags": [],
+    "status": "open",
+    "open_year": null,
+    "close_year": null,
+    "price_range": null,
+    "seats": null,
+    "format": null,
+    "group_id": null,
+    "ratings": {
+      "michelin_stars": 1,
+      "michelin_year": 2026,
+      "jbf": [],
+      "other": []
+    },
+    "website": null
+  },
+  {
+    "id": "rest_little_fish",
+    "name": "Little Fish",
+    "address": null,
+    "city": "Los Angeles",
+    "neighborhood": "Melrose Hill",
+    "state": "CA",
+    "cuisine_tags": [
+      "seafood"
+    ],
+    "status": "open",
+    "open_year": null,
+    "close_year": null,
+    "price_range": null,
+    "seats": null,
+    "format": null,
+    "group_id": null,
+    "ratings": {
+      "bib_gourmand": true,
+      "jbf": [],
+      "other": [
+        "Michelin Young Chef Award California 2026 (Anna Sonenshein & Niki Vahle)",
+        "Michelin Bib Gourmand (new 2026)",
+        "LA Times 101 2026 #29"
+      ]
+    },
+    "website": null
+  },
+  {
+    "id": "rest_barra_santos",
+    "name": "Barra Santos",
+    "address": null,
+    "city": "Los Angeles",
+    "neighborhood": null,
+    "state": "CA",
+    "cuisine_tags": [],
+    "status": "open",
+    "open_year": null,
+    "close_year": null,
+    "price_range": null,
+    "seats": null,
+    "format": null,
+    "group_id": null,
+    "ratings": {
+      "jbf": [],
+      "other": [
+        "F&W Best New Chef 2026 (Melissa López)",
+        "LA Times 101 2026 #80"
+      ]
+    },
+    "website": null
+  },
+  {
+    "id": "rest_kiln",
+    "name": "Kiln",
+    "address": null,
+    "city": "San Francisco",
+    "neighborhood": null,
+    "state": "CA",
+    "cuisine_tags": [],
+    "status": "open",
+    "open_year": null,
+    "close_year": null,
+    "price_range": null,
+    "seats": null,
+    "format": null,
+    "group_id": null,
+    "ratings": {
+      "michelin_stars": 2,
+      "michelin_year": 2026,
+      "jbf": [],
+      "other": [
+        "F&W Best New Chef 2026 (John Wesley)"
+      ]
+    },
+    "website": null
+  },
+  {
+    "id": "rest_quarter_sheets",
+    "name": "Quarter Sheets",
+    "address": null,
+    "city": "Los Angeles",
+    "neighborhood": "Echo Park",
+    "state": "CA",
+    "cuisine_tags": [],
+    "status": "open",
+    "open_year": null,
+    "close_year": null,
+    "price_range": null,
+    "seats": null,
+    "format": null,
+    "group_id": null,
+    "ratings": {
+      "bib_gourmand": true,
+      "jbf": [
+        "Outstanding Pastry Chef or Baker 2026 (semifinalist, Hannah Ziskin)"
+      ],
+      "other": [
+        "LA Times 101 2026 #19"
+      ]
+    },
+    "website": null
+  },
+  {
+    "id": "rest_moos_craft_barbecue",
+    "name": "Moo's Craft Barbecue",
+    "address": null,
+    "city": "Los Angeles",
+    "neighborhood": "Lincoln Heights",
+    "state": "CA",
+    "cuisine_tags": [],
+    "status": "open",
+    "open_year": null,
+    "close_year": null,
+    "price_range": null,
+    "seats": null,
+    "format": null,
+    "group_id": null,
+    "ratings": {
+      "bib_gourmand": true,
+      "jbf": [
+        "Best Chef: California 2026 (semifinalist, Andrew & Michelle Muñoz)"
+      ],
+      "other": [
+        "LA Times 101 2026 #51"
+      ]
+    },
+    "website": null
+  },
+  {
+    "id": "rest_torrisi",
+    "name": "Torrisi",
+    "address": "275 Mulberry St",
+    "city": "New York",
+    "neighborhood": "NoLita",
+    "state": "NY",
+    "cuisine_tags": [
+      "italian"
+    ],
+    "status": "open",
+    "open_year": 2022,
+    "close_year": null,
+    "price_range": null,
+    "seats": null,
+    "format": null,
+    "group_id": "group_major_food",
+    "ratings": {
+      "jbf": [],
+      "other": [
+        "NYT 100 Best NYC 2026 #3"
+      ],
+      "michelin_stars": 1,
+      "michelin_year": 2026
+    },
+    "website": null,
+    "notes": null
+  },
+  {
+    "id": "rest_cesar",
+    "name": "César",
+    "address": "333 Hudson St",
+    "city": "New York",
+    "neighborhood": "Hudson Square",
+    "state": "NY",
+    "cuisine_tags": [
+      "seafood",
+      "tasting-menu"
+    ],
+    "status": "open",
+    "open_year": 2024,
+    "close_year": null,
+    "price_range": null,
+    "seats": null,
+    "format": null,
+    "group_id": null,
+    "ratings": {
+      "jbf": [],
+      "other": [],
+      "michelin_stars": 2,
+      "michelin_year": 2026
+    },
+    "website": null,
+    "notes": null
+  },
+  {
+    "id": "rest_i_cavallini",
+    "name": "I Cavallini",
+    "address": null,
+    "city": "New York",
+    "neighborhood": "Williamsburg",
+    "state": "NY",
+    "cuisine_tags": [
+      "italian"
+    ],
+    "status": "open",
+    "open_year": null,
+    "close_year": null,
+    "price_range": null,
+    "seats": null,
+    "format": null,
+    "group_id": null,
+    "ratings": {
+      "jbf": [],
+      "other": [],
+      "michelin_stars": 1,
+      "michelin_year": 2026
+    },
+    "website": null,
+    "notes": null
+  },
+  {
+    "id": "rest_humm",
+    "name": "Humm",
+    "address": "435 Hudson St",
+    "city": "New York",
+    "neighborhood": "West Village",
+    "state": "NY",
+    "cuisine_tags": [],
+    "status": "open",
+    "open_year": 2026,
+    "close_year": null,
+    "price_range": null,
+    "seats": null,
+    "format": null,
+    "group_id": "group_humm",
+    "ratings": {
+      "jbf": [],
+      "other": []
+    },
+    "website": null,
+    "notes": null
+  },
+  {
+    "id": "rest_brasserie_boulud",
+    "name": "Brasserie Boulud",
+    "address": "1900 Broadway",
+    "city": "New York",
+    "neighborhood": "Upper West Side",
+    "state": "NY",
+    "cuisine_tags": [
+      "french",
+      "brasserie"
+    ],
+    "status": "open",
+    "open_year": 2026,
+    "close_year": null,
+    "price_range": null,
+    "seats": null,
+    "format": null,
+    "group_id": "group_dinex",
+    "ratings": {
+      "jbf": [],
+      "other": []
+    },
+    "website": null,
+    "notes": null
+  },
+  {
+    "id": "rest_cote_550",
+    "name": "Cote 550",
+    "address": "550 Madison Ave",
+    "city": "New York",
+    "neighborhood": "Midtown",
+    "state": "NY",
+    "cuisine_tags": [
+      "korean",
+      "steakhouse"
+    ],
+    "status": "open",
+    "open_year": 2026,
+    "close_year": null,
+    "price_range": null,
+    "seats": null,
+    "format": null,
+    "group_id": "group_gracious",
+    "ratings": {
+      "jbf": [],
+      "other": []
+    },
+    "website": null,
+    "notes": null
+  },
+  {
+    "id": "rest_sushi_nakazawa_weho",
+    "name": "Sushi Nakazawa West Hollywood",
+    "address": null,
+    "city": "West Hollywood",
+    "neighborhood": null,
+    "state": "CA",
+    "cuisine_tags": [
+      "japanese",
+      "sushi"
+    ],
+    "status": "open",
+    "open_year": 2026,
+    "close_year": null,
+    "price_range": null,
+    "seats": null,
+    "format": null,
+    "group_id": null,
+    "ratings": {
+      "jbf": [],
+      "other": []
+    },
+    "website": null,
+    "notes": null
+  },
+  {
+    "id": "rest_san_damian",
+    "name": "San Damián",
+    "address": "1025 Abbot Kinney Blvd",
+    "city": "Los Angeles",
+    "neighborhood": "Venice",
+    "state": "CA",
+    "cuisine_tags": [
+      "mexican",
+      "seafood"
+    ],
+    "status": "open",
+    "open_year": 2026,
+    "close_year": null,
+    "price_range": null,
+    "seats": null,
+    "format": null,
+    "group_id": null,
+    "ratings": {
+      "jbf": [],
+      "other": []
+    },
+    "website": null,
+    "notes": null
+  },
+  {
+    "id": "rest_pizzeria_sei_palms",
+    "name": "Pizzeria Sei Palms",
+    "address": "10700 Tabor St",
+    "city": "Los Angeles",
+    "neighborhood": "Palms",
+    "state": "CA",
+    "cuisine_tags": [
+      "pizza"
+    ],
+    "status": "open",
+    "open_year": 2026,
+    "close_year": null,
+    "price_range": null,
+    "seats": null,
+    "format": null,
+    "group_id": null,
+    "ratings": {
+      "jbf": [],
+      "other": []
+    },
+    "website": null,
+    "notes": null
   }
 ]
